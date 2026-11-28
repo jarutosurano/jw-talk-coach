@@ -4,6 +4,19 @@ All notable changes to this project will be documented in this file.
 
 ---
 
+## [4.63.0] - 2026-11-28
+
+### 30-min Blg. 11 "Hindi Bahagi ng Sanlibutan": v2 from a full review; model speaker's name removed
+
+**Added:**
+- `docs/talks/30min/11-hindi-bahagi-ng-sanlibutan/v2/index.md` + nav entry "(v2)", next to v1 (unchanged) for comparison. A Fable 5.2 review of v1 found five verses in the running text that were not current NWT (Mat 8:20, Ju 14:30, Luc 4:4, 8, 12), invented quotes for Satan and the crowd, three of four headings never spoken, only 3 outline phrases highlighted, a missing sub-point (espiritu ng sanlibutan / ugali ng Diyablo), section 4 at 0.8 of its 5 minutes, unexplained key texts (Ju 16:33; 1Ju 5:3, 4; 1Ju 2:17), storytelling mode (21 `{pause}`), and illustrations copied from the model delivery. v2 applies all 25 items: every quoted verse is exact NWT (column-cropped; Lucas 4 now named), all 4 headings spoken in green, every outline bullet highlighted once, Ju 18:36 gives the reason for neutrality, Eva and Pablo introduced, the clinic analogy closes at "hindi pabigat" (1Ju 5:3), Canada examples (walk-in clinic and fast food, extra shifts, a migrant congregation as family), normal spoken prose with 6 `{pause}`. ~3,146 spoken words (~27 min). Luc 4:4, 8, 12 and Ju 14:30 spot-checked again against the NWT PDF.
+
+**Changed:**
+- Renamed `talks/30min/11-hindi-bahagi-ng-sanlibutan/` transcript to `transcript-model-delivery.txt`, and removed the model speaker's name from v1, the outline, `reference/delivery-learnings.md` and this changelog (the repo is public). Older git history still contains it.
+- `talks/30min/11-hindi-bahagi-ng-sanlibutan/outline.md`: v2 notes.
+
+---
+
 ## [4.62.0] - 2026-11-27
 
 ### Pahayag Nov 27 rewritten (v2): "Mga May-edad Naming Kapatid, Mahalaga Kayo sa Kongregasyon"
@@ -1263,13 +1276,13 @@ been shown to say in one place is in them.
 ### Delivery learnings from a model speaker + new 30-min talk Blg. 11 + Blg. 184 enhancement
 
 **Added:**
-- `reference/delivery-learnings.md` — reusable catalog of 14 delivery techniques extracted from Brother Franz Trinidad's delivery of Blg. 11 (Aug 9, 2026): immersive "tayo" intro scenarios, the "mas mahalagang tanong" pivot, question chains with "Alam natin ang sagot," verbatim repetition of key definitions, contrast pairs (Eva vs Jesus), binary choice framing, self-examination applications ("saan tayo nadadala nang hindi namamalayan?"), recap-signposts, curiosity question before the final text, and more. Includes a 9-point checklist for future 30-min scripts.
-- `talks/30min/11-hindi-bahagi-ng-sanlibutan/` — transcript of the model delivery (`transcript-franz-trinidad.txt`), official outline docx (`S-34_TG_011.docx`), and `outline.md` (S-34-TG Blg. 11 content + goals + pending Bible-text list).
+- `reference/delivery-learnings.md` — reusable catalog of 14 delivery techniques extracted from a model delivery of Blg. 11 (Aug 9, 2026): immersive "tayo" intro scenarios, the "mas mahalagang tanong" pivot, question chains with "Alam natin ang sagot," verbatim repetition of key definitions, contrast pairs (Eva vs Jesus), binary choice framing, self-examination applications ("saan tayo nadadala nang hindi namamalayan?"), recap-signposts, curiosity question before the final text, and more. Includes a 9-point checklist for future 30-min scripts.
+- `talks/30min/11-hindi-bahagi-ng-sanlibutan/` — transcript of the model delivery (`transcript-model-delivery.txt`), official outline docx (`S-34_TG_011.docx`), and `outline.md` (S-34-TG Blg. 11 content + goals + pending Bible-text list).
 - `docs/talks/30min/11-hindi-bahagi-ng-sanlibutan/index.md` — full 30-min script (no date yet — future talk) modeled on the transcript and improved: clinic/lechon intro, "Nasusulat ×3" refrain, Eva-vs-Jesus contrast, weekends application for sports/entertainment idols, "may matitira — sino kaya?" curiosity close on 1 Ju 2:17. **Scripture quote bodies are visible placeholders pending exact NWT Tagalog text from the speaker.**
 - `talks/30min/184-kamatayan-ba-ang-wakas-ng-lahat/S-34_TG_184.docx` — official outline copy.
 
 **Changed:**
-- `docs/talks/30min/184-kamatayan-ba-ang-wakas-ng-lahat/index.md` — Franz-style delivery pass: "ulitin natin" repetition on the Ec 7:2 key line, two-bida contrast framing (Adan nangutang vs Jesus nagbayad), binary choice before "Ibinigay niya," question chain on anti-aging research, recap-signpost opening Point 4, delivery-reminders note updated.
+- `docs/talks/30min/184-kamatayan-ba-ang-wakas-ng-lahat/index.md` — model-delivery-style pass: "ulitin natin" repetition on the Ec 7:2 key line, two-bida contrast framing (Adan nangutang vs Jesus nagbayad), binary choice before "Ibinigay niya," question chain on anti-aging research, recap-signpost opening Point 4, delivery-reminders note updated.
 - `mkdocs.yml` — added Blg. 11 nav entry under 30-Minute talks.
 
 ---

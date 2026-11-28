@@ -698,4 +698,4 @@ Pero tayo, mga kapatid —
 
 **Formula:** Ang alok ng sistema — panandalian. Ang gumagawa ng kalooban ng Diyos — **mananatili magpakailanman.**
 
-**Delivery model:** Brother Franz Trinidad (Aug 9, 2026) — immersive "tayo" scenarios, Eva-vs-Jesus contrast, "Nasusulat ×3" refrain, recap-signposts, self-examination applications.
+**Delivery model:** isang model delivery (Aug 9, 2026) — immersive "tayo" scenarios, Eva-vs-Jesus contrast, "Nasusulat ×3" refrain, recap-signposts, self-examination applications.

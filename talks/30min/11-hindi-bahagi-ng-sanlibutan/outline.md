@@ -12,7 +12,7 @@
 
 ## Goals
 
-1. **Model the delivery on Brother Franz Trinidad's version** (see `transcript-franz-trinidad.txt` in this folder) — immersive "tayo" scenarios, local examples (klinik/lechon intro), Eva-vs-Jesus contrast, self-examination questions, explicit "Ano ang lesson para sa atin?" bridges.
+1. **v1 was modeled on a recorded delivery of this outline** (see `transcript-model-delivery.txt` in this folder) — immersive "tayo" scenarios, local examples (klinik/lechon intro), Eva-vs-Jesus contrast, self-examination questions, explicit "Ano ang lesson para sa atin?" bridges.
 2. **Delivery style:** Storytelling/conversational — follow the outline's flow, but explain in natural words; re-use outline keywords at section starts so an elder can track.
 3. **Timing:** 30-minute slot; aim for ~26-27 minutes so delivery is relaxed.
 4. See `reference/delivery-learnings.md` for the full technique catalog extracted from the transcript.
@@ -176,8 +176,14 @@ No image — the S-34-TG Blg. 11 outline has no artwork.
 
 ## Notes
 
-- **Model:** Brother Franz Trinidad's delivery (Aug 9, 2026) — see `transcript-franz-trinidad.txt`.
+- **Model:** a model delivery (Aug 9, 2026) — see `transcript-model-delivery.txt`.
 - **Signature intro:** Clinic/doctor analogy — bawal ang matataba/matamis/maalat, paglabas gutom, at ang unang nakikita ay lechon/liempo/sisig/pares. Pivot: "Bakit yung mas promoted sa atin ay yung alam nating makakasama? Bakit ganoon ang sistema?"
 - **Key contrast device:** Eva vs Jesus — parehong inakit ni Satanas; si Eva nag-give in, si Jesus tumanggi gamit ang "Nasusulat..."
 - **Modern applications from the model:** politics sa social media (like/share/react), kabataang inieelect na class president, "More. More." mindset, pioneers na hindi naman pumayat/nagkagulanit ("kabaligtaran pa nga"), sports/concerts tuwing weekends vs spiritual routine, pag-gaya sa itsura ng idolo.
 - **Structure discipline:** explicit recap-signposts between sub-points ("Yun ang unang dalawa... tingnan natin ang ikatlo").
+
+### v2 (Nov 28, 2026)
+
+- `docs/talks/30min/11-hindi-bahagi-ng-sanlibutan/v2/index.md`, next to v1 for comparison. Built from a full review (all 25 items applied): exact NWT for every quoted verse (Mat 8:20, Ju 14:30, Luc 4:3-12 were old wording in v1), all 4 headings spoken, every outline bullet highlighted once, the missing "espiritu ng sanlibutan" sub-point restored, section 4 expanded, Ju 16:33 and 1Ju 5:3, 4 explained, normal spoken prose (6 `{pause}`), Canada examples, no named brother. ~3,146 spoken words (~27 min).
+- Spots for Jayr's own examples: section 2 (nagbawas ng oras sa trabaho), section 3 pagkapoot (who helped him settle in Canada), section 3 after Ju 16:33 (a real moment of not retaliating).
+- lv 52 (kahon) and w11 1/15 are not stored; v2 attributes nothing to them.

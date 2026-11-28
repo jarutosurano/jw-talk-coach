@@ -4,9 +4,9 @@ Catalog ng mga delivery technique na napansin sa mga huwarang pahayag. Gamitin i
 
 ---
 
-## Source 1: Brother Franz Trinidad — Blg. 11 "Hindi Bahagi ng Sanlibutan" (Aug 9, 2026)
+## Source 1: Model delivery — Blg. 11 "Hindi Bahagi ng Sanlibutan" (Aug 9, 2026)
 
-Transcript: `talks/30min/11-hindi-bahagi-ng-sanlibutan/transcript-franz-trinidad.txt`
+Transcript: `talks/30min/11-hindi-bahagi-ng-sanlibutan/transcript-model-delivery.txt`
 
 ### 1. Immersive "tayo" scenario bilang intro (Aralin 1, 8)
 
