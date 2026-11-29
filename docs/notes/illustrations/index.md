@@ -6,6 +6,18 @@ Mga analogy na puwedeng gamitin ulit, ayon sa topic. Pinakabago sa itaas.
 
 ---
 
+## Tatay na nagpagawa ng tulay
+
+*Nov 28, 2026 · topic: pagkasaserdote, si Jehova ang gumawa ng paraan · w26.09 ¶3; Heb. 5:1, 4*
+
+> "Isipin po ninyo ang isang tatay na nasa kabila ng ilog, at nasa kabila naman ang anak niya. Gustong-gusto niyang makasama ang anak niya, pero hindi ito makatawid. Kaya ang tatay mismo ang nagpagawa ng tulay."
+
+- Ganiyan si Jehova: makasalanan ang mga Israelita, kaya nag-atas siya ng mataas na saserdote na "maglingkod sa Diyos para sa mga tao" at maghandog ng "hain para sa mga kasalanan" (Heb. 5:1). Ang mga saserdote ang naging tulay.
+- Bakit tumatama: "Gusto ni Jehova na maging malapít sila sa kaniya" (¶3), at ang mataas na saserdote ay "tinawag siya ng Diyos, gaya ni Aaron" (Heb. 5:4). Si Jehova ang gumawa ng paraan, gaya ng tatay.
+- Bagay sa larawan ng w26.09 p. 21 (tulay sa bangin).
+
+---
+
 ## Bangin / gap: kasalanan at ang tulay
 
 *Nov 28, 2026 · topic: minanang kasalanan, pagkasaserdote · w26.09 ¶1, ¶3*

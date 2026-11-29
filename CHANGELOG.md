@@ -4,6 +4,19 @@ All notable changes to this project will be documented in this file.
 
 ---
 
+## [4.65.0] - 2026-11-29
+
+### Watchtower Nov 29: Jayr's own answers for items 1-3; new illustration note
+
+**Added:**
+- `docs/watchtower/kaayusan-sa-pagkasaserdote/index.md`: orange `!!! warning "Sagot ko"` boxes for items 1-3, after a full review of each item with Jayr. Item 1: the gap from inherited sin, ending on Efe 2:12 "nang walang pag-asa at walang Diyos". Item 2: the three points, (1) (2) (3). Item 3: the father who had a bridge built (Heb 5:1 phrases, NWT p. 1838; "inatasan ni Jehova" ¶3 and Heb 5:4). Item 1 bullets: added "alam man nila iyon o hindi" (the first line of ¶1, missing before).
+- `docs/notes/illustrations/index.md`: "Tatay na nagpagawa ng tulay".
+
+**Changed:**
+- `runbooks/watchtower.md`: the optional "Sagot ko" box is part of the answer format.
+
+---
+
 ## [4.64.0] - 2026-11-28
 
 ### New "Notes" tab: Later, Shepherding, Gems, Illustrations

@@ -41,6 +41,7 @@ Per question (use `### N — [exact question text] (Scripture ref if any)`):
 2. **Direktang sagot:** — 1-2 sentence GENERALIZED answer (no "ako"/"tayo" — user personalizes later); short, concise, direct
 3. `!!! success "Sagot kapag binasa nang malakas"` — the answer as spoken aloud, built from the bullets, using the Bible as much as possible (cite/weave scriptures). Most answers stay short; mark deeper ones `"Sagot kapag binasa nang malakas (mas malalim)"` — use the deep version for "Basahin" texts and key paragraphs
 4. **Tanong para ikapit:** — 1 application question (question form, not statement)
+5. Optional, only when Jayr writes or approves his own answer (from Nov 29, 2026): `!!! warning "Sagot ko"` (orange box) placed right after the green box and before **Tanong para ikapit:**. Plain, own words; an illustration is fine if checked against the paragraph; quote only exact NWT phrases.
 
 Review questions ("ANO ANG SAGOT MO?" / end-of-article box):
 - Heading `## MGA ARAL NA NATUTUHAN`

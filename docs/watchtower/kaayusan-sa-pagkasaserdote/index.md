@@ -15,6 +15,7 @@ Pag-aaral sa Bantayan — Nobyembre 23-29, 2026
 
 **Mahahalagang punto:**
 
+- Kailangang-kailangan ng lahat ng tao ng tulong, **alam man nila iyon o hindi**
 - **Nagmana tayong lahat ng kasalanan at napalayo tayo sa Diyos** (Efe. 2:12; Col. 1:21)
 - Dahil sa kasalanan, nagkaroon ng **napakalaking pagitan na naghihiwalay sa Diyos at sa tao**
 - **Kung sa sarili lang natin, hindi natin kayang makalapit sa Diyos**
@@ -27,6 +28,9 @@ Nagmana ang lahat ng tao ng kasalanan, kaya napalayo sila sa Diyos at nagkaroon 
 
 !!! success "Sagot kapag binasa nang malakas"
     Kailangan po natin ng tulong kasi nagmana tayong lahat ng kasalanan, at dahil diyan, napalayo tayo sa Diyos, gaya ng sinasabi sa Colosas 1:21. Nagkaroon ng napakalaking pagitan sa Diyos at sa tao. Kung sa sarili lang natin, hindi natin kayang makalapit sa kaniya. At kung hindi tayo malapít sa Diyos, walang saysay ang buhay natin at wala tayong pag-asa. Kaya ang ganda pong malaman na binigyan tayo ni Jehova ng tulong.
+
+!!! warning "Sagot ko"
+    Dahil sa minana nating kasalanan, may malaking gap sa pagitan natin at ni Jehova, at hindi natin iyon kayang ayusin nang mag-isa. Kaya kailangan natin ng tulong. Kasi kung wala ang tulong niya, parang namumuhay tayo sa wala. Walang saysay ang buhay natin, at gaya ng sabi sa Efeso 2:12, mabubuhay tayo "nang walang pag-asa at walang Diyos."
 
 **Tanong para ikapit:**
 
@@ -49,6 +53,9 @@ Tatalakayin kung paano naging pagpapala noon ang kaayusan sa pagkasaserdote, kun
 
 !!! success "Sagot kapag binasa nang malakas"
     Para iligtas tayo mula sa kasalanan, binigyan po tayo ni Jehova ng napakagandang regalo, ang kaayusan sa pagkasaserdote. Tatalakayin natin kung paano iyan naging pagpapala sa mga tao noon, kung paano tayo nakikinabang dito ngayon at sa hinaharap, at panghuli, kung paano nito ipinapakita na mahal na mahal tayo ni Jehova.
+
+!!! warning "Sagot ko"
+    Ang tatalakayin natin: (1) kung paano naging pagpapala sa mga tao noon ang kaayusan sa pagkasaserdote, (2) kung paano tayo nakikinabang dito ngayon at patuloy na makikinabang sa hinaharap, at (3) kung paano nito ipinapakita na mahal na mahal tayo ni Jehova.
 
 **Tanong para ikapit:**
 
@@ -80,6 +87,11 @@ Inatasan ni Jehova ang mataas na saserdote para tulungan ang mga tao na maglingk
 
 !!! success "Sagot kapag binasa nang malakas (mas malalim)"
     Sabi po sa Hebreo 5:1, ang mataas na saserdote ay "inatasang maglingkod sa Diyos para sa mga tao, nang sa gayon ay makapaghandog siya ng mga kaloob at hain para sa mga kasalanan." Gusto ni Jehova na maging malapít sa kaniya ang mga Israelita, kaya inatasan niya ang mataas na saserdote para tulungan silang maglingkod sa kaniya. Dahil sa mga saserdote, naging posible na tanggapin ng Diyos ang pagsamba ng mga taong nagmamahal sa kaniya, kahit makasalanan sila. Makikita iyan sa larawan: may tulay na nakatawid sa malalim na bangin. Sabi ng caption, dahil sa kasalanan, napahiwalay tayo sa Diyos, at naging tulay ang kaayusan sa pagkasaserdote para mapalapít tayo sa kaniya.
+
+!!! warning "Sagot ko"
+    Isipin po ninyo ang isang tatay na nasa kabila ng ilog, at nasa kabila naman ang anak niya. Gustong-gusto niyang makasama ang anak niya, pero hindi ito makatawid. Kaya ang tatay mismo ang nagpagawa ng tulay.
+
+    Ganiyan ang ginawa ni Jehova. Makasalanan ang mga Israelita, kaya hindi sila basta makalapit sa kaniya. Kaya ayon sa Hebreo 5:1, nag-atas siya ng mataas na saserdote na "maglingkod sa Diyos para sa mga tao" at maghandog ng "hain para sa mga kasalanan." Dahil diyan, tinanggap ni Jehova ang pagsamba nila. Ang mga saserdote ang naging tulay.
 
 **Tanong para ikapit:**
 
