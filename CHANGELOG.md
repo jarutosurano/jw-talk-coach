@@ -4,6 +4,18 @@ All notable changes to this project will be documented in this file.
 
 ---
 
+## [4.64.0] - 2026-11-28
+
+### New "Notes" tab: Later, Shepherding, Gems, Illustrations
+
+**Added:**
+- `docs/notes/{later,shepherding,gems,illustrations}/index.md` + a top-level `Notes` tab in `mkdocs.yml` (Jayr asked for a menu to sort study brainstorms into four categories). First entries come from the Nov 29 Watchtower study (pagkasaserdote): Mateo 5:3 with ¶1, the two roles of a priest, a priesthood then-and-now table, the bangin / minanang utang / anunsiyo illustrations, a shepherding point for someone who feels unworthy, and three open questions (1 Tim 2:5, elders, Heb 13:15). Facts were checked against wol.jw.org (it-2 "Saserdote", it-2 "Tagapamagitan", g93 10/8 p. 26-27, w12 1/15 p. 26-30) and NWT crops.
+
+**Changed:**
+- `CLAUDE.md` publishing rule and `runbooks/publishing.md` tab table: `docs/notes/` is allowed (public, so Shepherding never names real people).
+
+---
+
 ## [4.63.0] - 2026-11-28
 
 ### 30-min Blg. 11 "Hindi Bahagi ng Sanlibutan": v2 from a full review; model speaker's name removed

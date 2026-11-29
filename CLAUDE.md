@@ -38,7 +38,8 @@ runbook it must read. If this file and a runbook disagree, this file wins.
 - **Only `index.md` scripts go in `docs/`** (published). Outlines, summaries and reference files stay in
   root-level folders and are NEVER placed in `docs/`.
 - Published: `docs/talks/{5min,10min,30min}/*/index.md`, `docs/espirituwal-na-hiyas/*/index.md`, `docs/cbs/*/index.md`,
-  `docs/watchtower/*/index.md`, `docs/field-ministry/*/index.md`, `docs/index.md` (homepage). Pictures sit next to
+  `docs/watchtower/*/index.md`, `docs/field-ministry/*/index.md`, `docs/notes/{later,shepherding,gems,illustrations}/index.md`
+  (study notes, public: never real names), `docs/index.md` (homepage). Pictures sit next to
   their `index.md` (`picture.jpg`, `picture-1.jpg`, …).
 - Not published (root level, same folder name): `talks/…/outline.md, summary.md`, `espirituwal-na-hiyas/…/outline.md`,
   `cbs/…/outline.md`, `watchtower/…/outline.md`, `field-ministry/…/outline.md`, `runbooks/`, and `reference/`:

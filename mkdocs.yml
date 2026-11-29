@@ -134,6 +134,11 @@ nav:
       - Aug 24-30: cbs/0824-wcg-kabanata-05/index.md
     - Feb 2026:
       - Feb 9-15: cbs/0209-lfb-aral-60-61/index.md
+  - Notes:
+    - Later: notes/later/index.md
+    - Shepherding: notes/shepherding/index.md
+    - Gems: notes/gems/index.md
+    - Illustrations: notes/illustrations/index.md
 
 extra_css:
   - stylesheets/extra.css
