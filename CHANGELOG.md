@@ -4,6 +4,18 @@ All notable changes to this project will be documented in this file.
 
 ---
 
+## [4.67.0] - 2026-12-02
+
+### Blg. 11 v1: trimmed to ~25 minutes; layover gem in section 4
+
+**Changed:**
+- `docs/talks/30min/11-hindi-bahagi-ng-sanlibutan/index.md`: trimmed from ~3,220 to ~2,810 spoken words (~24 min at Jayr's pace, ~25 with pauses), at Jayr's request. Cuts are repetition only (recap lines, retellings, doubled questions); every example and text stays. Section timings now 4/10/7/4.
+
+**Added:**
+- Same file, section 4: an original "layover" illustration before 2 Corinto 4:18 (not in the right place, but make the most of where you are; leave a little good behind). Fills section 4, which ran ~2 of its minutes.
+
+---
+
 ## [4.66.0] - 2026-12-02
 
 ### Blg. 11 v1 replaced with the refined model delivery
