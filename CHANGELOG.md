@@ -4,6 +4,15 @@ All notable changes to this project will be documented in this file.
 
 ---
 
+## [4.68.0] - 2026-12-02
+
+### Blg. 11 v1: new winter intro
+
+**Changed:**
+- `docs/talks/30min/11-hindi-bahagi-ng-sanlibutan/index.md`: the clinic intro is replaced by a "first winter in Canada" intro (Jayr chose it): lifeless things take the temperature around them, a living body keeps its own; we can't avoid the world any more than winter. Keeps "Deserve mo 'yan / Ako muna" for the section 3 callback. Section 1 adds Efe 2:1, 2 (exact NWT p. 1790: "tagapamahala na may awtoridad sa hanging umiimpluwensiya ngayon sa mga masuwayin"; "binuhay kayo ng Diyos"), which fills the "espiritu ng sanlibutan" sub-point. Section 2 adds one callback line after Ju 14:30. Length unchanged (~25 min).
+
+---
+
 ## [4.67.0] - 2026-12-02
 
 ### Blg. 11 v1: trimmed to ~25 minutes; layover gem in section 4

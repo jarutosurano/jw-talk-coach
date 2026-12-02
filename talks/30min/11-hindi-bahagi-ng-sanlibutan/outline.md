@@ -186,6 +186,7 @@ No image — the S-34-TG Blg. 11 outline has no artwork.
 
 - `docs/talks/30min/11-hindi-bahagi-ng-sanlibutan/index.md` is now the model delivery itself, wording refined at Jayr's request (Dec 2): same flow, examples and texts; transcription errors fixed; every read or quoted verse in exact NWT; title line added after Ju 17:16; no highlights; no speaker name. ~3,500 words incl. readings (model ran 27:19).
 - Same day: trimmed to ~2,810 spoken words (~25 min, Jayr's target) and added Claude's "layover" illustration in section 4, before 2Co 4:18.
+- Same day: clinic intro replaced by a "first winter in Canada" intro (living body keeps its own heat); Efe 2:1, 2 added in section 1 (NWT p. 1790); one callback after Ju 14:30.
 
 ### v2 (Nov 28, 2026)
 

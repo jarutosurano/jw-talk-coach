@@ -12,31 +12,21 @@ title: '"Hindi Bahagi ng Sanlibutan"—Bilang Pagtulad kay Kristo'
     Talakayin ang halimbawa ni Kristo. Tulungan ang mga tagapakinig na maunawaan ang praktikal na mga paraan kung paano magiging hindi bahagi ng sanlibutan, gamit ang lokal na mga halimbawa hangga't maaari.
 
 !!! note "Tungkol sa script na ito"
-    Base sa isang recorded na model delivery ng outline na ito. Inayos ang wording at pinaikli para sa ~25 minuto; pareho ang daloy, mga halimbawa at mga teksto. Ang binasang mga teksto ay eksaktong NWT.
+    Base sa isang recorded na model delivery ng outline na ito. Inayos ang wording at pinaikli para sa ~25 minuto; bago ang intro (winter), pareho ang daloy, mga halimbawa at mga teksto. Ang binasang mga teksto ay eksaktong NWT.
 
 ---
 
 ## INTRO
 
-Pag-isipan po natin ito, mga kapatid. Isipin natin na tayo mismo ang nasa sitwasyon.
+Natatandaan pa po ba ninyo ang una ninyong winter dito sa Canada? O kung dito kayo lumaki, ang pinakamalamig na araw na naranasan ninyo? Minus 30 with wind chill. Naghihintay ka ng bus, at parang tumatagos ang lamig hanggang buto.
 
-Nagpunta tayo sa isang klinik para magpa-check-up kasi hindi maganda ang pakiramdam natin. Sabi ng doktor: "Huwag ka munang kumain ng matatabang pagkain. Bawal muna. Matatamis na pagkain, bawal din. Maaalat na pagkain, bawal din. Kahit anong alak, bawal muna. At bawal ka munang magpuyat. Magpahinga ka nang marami."
+Pero pansinin po natin ito. Ang bangko sa bus stop, kasinlamig ng hangin. Ang poste, kasinlamig ng hangin. Ang nakaparadang kotse, kasinlamig din. Pero ikaw na nakatayo sa tabi nila, ang loob ng katawan mo ay mga 37 degrees pa rin. Bakit? Kasi buháy ka. Ang mga bagay na walang buhay, sumusunod sa temperatura ng paligid. Ang may buhay, may sariling init.
 
-At siyempre, gusto nating gumaling. Kaya bigla tayong naging health conscious. Nakinig tayo, at desidido tayong sumunod sa payo ng doktor.
+Pero alam din natin: kapag matagal tayo sa labas nang walang proteksiyon, unti-unting papasok ang lamig. At ang delikado, kadalasan hindi natin ito namamalayan.
 
-Medyo humaba ang sesyon bago lumabas ang findings. Kaya paglabas natin ng klinik, gutom na tayo. At ano ang agad nating nakita paglabas? Lechon. Liempo. Sisig. Pares. At siyempre, masarap ang mga iyan, may kasama pang soft drinks. Iyan ang mga choice na madali.
+Ganiyan din po ang mundong ginagalawan natin. May sarili rin itong ihip ng hangin. Sa entertainment, sa lifestyle, sa trabaho, sa school, iisa ang sinasabi: "Deserve mo 'yan." "You only live once." "Ako muna." Ang madali, ang masarap, ang masaya, iyon ang promoted, kahit alam nating makakasama sa atin. At ang karamihan, sumusunod na lang sa temperatura ng paligid.
 
-Ano sana ang gusto natin, para health conscious? Salad. Mixed vegetables. Pero iyon ang mahirap hanapin.
-
-Gutom ka na, kaya ang sabi mo: "Sige, ngayon lang naman." Bumili ka ng lechon at liempo, umuwi ka, at kinain mo iyon habang nanonood ng TV, kasama ang soft drinks.
-
-Tanong: gagaling pa ba tayo sa sakit natin? Bubuti ba ang kalusugan natin sa ganoon? Alam nating hindi.
-
-Pero baka may nakakaligtaan tayong mas mahalagang tanong. Bakit ganoon? Bakit parang wala tayong ibang choice? Bakit parang ang mas promoted sa atin ay ang alam nating makakasama sa atin? Bakit ganoon ang sistema?
-
-Ganiyan din sa entertainment, sa lifestyle, at sa iba pang bahagi ng buhay. Ano ang inaalok sa atin? Ang masaya, ang madali, ang masarap. Pero sa totoo lang, mapanganib ang mga ganitong bagay sa buhay natin. Sabi nila: "Deserve mo 'yan." "You only live once." "Ako muna."
-
-Dapat ba tayong maging bahagi ng ganitong klaseng mundo? May kakayahan kaya tayong pumili ng iba, bukod sa inaalok ng sistemang ito?
+Hindi natin maiiwasan ang mundong ito, gaya ng hindi natin maiiwasan ang winter. Kailangan pa rin nating magtrabaho, mag-aral, at lumabas sa ministeryo. Kaya ang tanong: puwede ba tayong mamuhay sa ganitong lamig nang hindi tayo nagiging kasinlamig nito? Puwede bang nasa mundo tayo, pero hindi tayo bahagi nito?
 
 ---
 
@@ -57,7 +47,7 @@ Ang "sanlibutan" sa kontekstong ito ay tumutukoy sa di-matuwid na lipunan ng tao
 
 Bakit kaya ganoon ang ipinanalangin ni Jesus? Kasi sinasabi ng 1 Juan 5:19: "ang buong mundo ay nasa ilalim ng kapangyarihan ng isa na masama." Diyan tayo nakatira ngayon, sa ganoong klaseng mundo. Tayo mismo ang eyewitness sa nangyayari sa buong mundo ngayon.
 
-Gusto ba ng Diyos ang kamatayan? Gusto ba niya ang pagdurusa? Gusto ba niya ang pagkakasakit? Hindi po. Si Satanas mismo ang kumokontrol sa mundo ngayon. Siya ang humuhubog dito, at siya ang nagpo-promote nito sa mga tao. Siya ang gumagawa ng mga trend para mapalayo ang mga tao sa tunay na Diyos, para maging hiwalay sila sa Kaniya, o para tahasan nilang gawin ang kabaligtaran ng mga pamantayan ng Diyos na Jehova.
+Gusto ba ng Diyos ang kamatayan? Gusto ba niya ang pagdurusa? Gusto ba niya ang pagkakasakit? Hindi po. Si Satanas mismo ang kumokontrol sa mundo ngayon. Siya ang humuhubog dito, at siya ang nagpo-promote nito sa mga tao. Kaya sa Efeso 2:2, tinawag siyang "tagapamahala na may awtoridad sa hanging umiimpluwensiya ngayon sa mga masuwayin." Base sa referensya natin, ang espiritu ng sanlibutan ay parang hanging puwede nating malanghap. Iyan ang wind chill ng mundong ito. Sinasabi rin doon na dati, patay ang mga Kristiyanong iyon dahil sa kanilang mga pagkakamali at kasalanan, noong namumuhay sila "gaya ng mga tao sa sistemang ito." Pero sabi ni Pablo: "binuhay kayo ng Diyos." Siya ang gumagawa ng mga trend para mapalayo ang mga tao sa tunay na Diyos, para maging hiwalay sila sa Kaniya, o para tahasan nilang gawin ang kabaligtaran ng mga pamantayan ng Diyos na Jehova.
 
 Oo, narito tayo ngayon sa mundong ito. Pero ayaw nating maging bahagi nito. Paano natin iyon magagawa?
 
@@ -103,7 +93,7 @@ Subok na subok na ito ng matatagal nang lingkod ni Jehova. Marami ang nagbawas n
 
 ### Impluwensiya ng sanlibutan
 
-Ikatlo: hinayaan ba ni Jesus na maimpluwensiyahan siya? Hindi. Iyan mismo ang sinasabi sa Juan 14:30: "ang tagapamahala ng mundo ay dumarating, at wala siyang kontrol sa akin." Ang tinutukoy niya ay si Satanas. Walang kontrol si Satanas sa kaniya.
+Ikatlo: hinayaan ba ni Jesus na maimpluwensiyahan siya? Hindi. Iyan mismo ang sinasabi sa Juan 14:30: "ang tagapamahala ng mundo ay dumarating, at wala siyang kontrol sa akin." Ang tinutukoy niya ay si Satanas. Walang kontrol si Satanas sa kaniya. Nasa parehong lamig si Jesus, pero hindi siya lumamig.
 
 Buksan po natin ang 1 Juan kabanata 2, bersikulo 15 at 16. Pansinin po natin ang tatlong bagay na binabanggit dito.
 
