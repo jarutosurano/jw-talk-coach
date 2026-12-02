@@ -4,6 +4,16 @@ All notable changes to this project will be documented in this file.
 
 ---
 
+## [4.66.0] - 2026-12-02
+
+### Blg. 11 v1 replaced with the refined model delivery
+
+**Changed:**
+- `docs/talks/30min/11-hindi-bahagi-ng-sanlibutan/index.md`: v1 is now the recorded model delivery of outline 11 itself, wording refined (Jayr, Dec 2): same flow, examples and texts; transcription errors fixed (e.g. "1 Corinto 4:18" → 2 Corinto 4:18, "paragraph 16" → bersikulo 16); every read or quoted verse in exact NWT from the column crops (Luc 4:3-12, Ju 13:14, 15; 14:30; 15:12, 13, 18, 19; 16:11; Mat 5:44; 1Ju 5:19; 2Co 4:18); talk title said once after Ju 17:16; no highlights, by request; no speaker name. v2 unchanged.
+- `talks/30min/11-hindi-bahagi-ng-sanlibutan/outline.md`: note on the v1 replacement.
+
+---
+
 ## [4.65.0] - 2026-11-29
 
 ### Watchtower Nov 29: Jayr's own answers for items 1-3; new illustration note
