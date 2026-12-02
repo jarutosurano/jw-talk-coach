@@ -4,6 +4,15 @@ All notable changes to this project will be documented in this file.
 
 ---
 
+## [4.69.0] - 2026-12-02
+
+### Blg. 11 v1: back to the model speaker's own wording
+
+**Changed:**
+- `docs/talks/30min/11-hindi-bahagi-ng-sanlibutan/index.md`: the body is back to the recorded delivery's own Taglish ("yung", "no?", "Aba", "Imagine", "Sabi nila, deserve mo yan. You only live once. O, ako muna."), so Jayr can copy a native speaker's phrasing. Only mis-heard words and factual slips are fixed (sanlibutan, Juan 14:30, "verse 16" not "paragraph 16", tuktok ng templo not bangin, 2 Corinto 4:18 not 1 Corinto). Kept: the winter intro, Efe 2:2, the "parehong lamig" line, the layover gem, exact NWT in every reading. Undoes the 4.67.0 trims: ~3,460 spoken words (~29 min at Jayr's pace).
+
+---
+
 ## [4.68.0] - 2026-12-02
 
 ### Blg. 11 v1: new winter intro
