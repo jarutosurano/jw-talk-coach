@@ -20,6 +20,7 @@ Full copyrighted JW publication PDFs are stored here for research/citation. This
 | w | Ang Bantayan (Pag-aaral) Hulyo 2026 — study articles Setyembre 7–Oktubre 4, 2026 | `w_TG_202607.pdf` |
 | w | Ang Bantayan (Pag-aaral) Agosto 2026 — study articles Oktubre 5–Nobyembre 1, 2026 (downloaded Oct 30 via jw.org pub-media API) | `w_TG_202608.pdf` |
 | w | Ang Bantayan (Pag-aaral) Setyembre 2026 — study articles Nobyembre 2–Disyembre 6, 2026 (downloaded Nov 6 via jw.org pub-media API) | `w_TG_202609.pdf` |
+| w | Ang Bantayan (Pag-aaral) Pebrero 2018 — p. 18-22 "Ano ang Ibig Sabihin ng Pagiging Taong Espirituwal?" (outline 11, pt14 Yunit 7 (B) ref; downloaded Dec 3 via pub-media API) | `w_TG_201802.pdf` |
 | w | Ang Bantayan (Pag-aaral) Agosto 2020 — Araling Artikulo 33 "Pagkabuhay-Muli—Patunay ng Pag-ibig, Karunungan, at Pagtitiis ng Diyos" (Blg. 184 research) | `w_TG_202008.pdf` |
 | wcg | Lakas-Loob na Lumakad Kasama ng Diyos (Walk Courageously With God) — **current CBS book**, 54 kabanata | `wcg-lakas-loob-na-lumakad-kasama-ng-diyos.pdf` |
 | nwt | Bagong Sanlibutang Salin ng Banal na Kasulatan (makabagong-wika) — source for exact NWT Tagalog Bible text | `nwt-bagong-sanlibutang-salin.pdf` |
@@ -166,5 +167,7 @@ text stays local. Only short cited excerpts go into committed research/outline f
 | w26.09 | "Ipinapakita ng Kaayusan sa Pagkasaserdote ang Pag-ibig ni Jehova" (p. 20-25) | Watchtower Nov 23-29 |
 | wcg19 | wcg Kabanata 19 (Jepte at anak niyang babae) — Alamin + Tingnan Din references (it "Jepte", w17.04 4 ¶6, w16.04 5-9) | CBS Nov 30–Dec 6 |
 | w26.09 | "Huwag Magpaimpluwensiya sa 'Espiritu ng Sanlibutan'" (p. 26-31) | Watchtower Nov 30–Dec 6 |
+| w12.10.15 | "Anong Uri ng Espiritu ang Ipinakikita Mo?" (p. 12-16; wol 2012765) | Outline 11: pt14 Yunit 7 (B) ref, ¶4 "hangin" |
+| w13.01.15 | "Huwag Hayaan ang Anuman na Mailayo Ka kay Jehova" (decoded from JW Library) | Outline 11: pt14 Yunit 7 (B) ref, ¶11-15 libangan |
 
 **Note:** `lmd apendise A` (used for 5/10-min talk assignments) is the sample-presentation topic list in the lmd book — each numbered item is a one-line theme + cited scriptures (not a paragraph). E.g., `#18. Inihula ni Jesus ang mga pangyayaring nakikita natin ngayon.—Mat. 24:3, 7, 8, 14; Luc. 21:10, 11.`

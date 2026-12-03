@@ -129,6 +129,49 @@ Noong kabataan pa si Pablo, na kilala noon bilang Saul, waring malayo ang marara
 
 12 Ganiyan din ba ang determinasyon mo? Bagaman hindi madaling mamuhay nang may katapatan, alam nating nagdudulot ito ng pagpapala at pagsang-ayon ni Jehova, at iyan ang tunay na tagumpay. (Kaw. 10:22)
 
+### pt14 Yunit 7 (B) "Labanan 'ang Espiritu ng Sanlibutan'" — idea lang (added Dec 3, 2026)
+
+<!--
+Pioneer Service School book (pt14), from JW Library. Hindi ito public sa jw.org, at public ang repo na ito:
+sariling buod lang dito, walang mahabang sipi. Buong text (local, git-ignored):
+reference/books/pt14_TG/pt14_TG.txt, dokumento [16]. Ang Yunit ay discussion questions para sa payunir;
+ang mga sagot ay nasa mga reference na nakalista sa ibaba (w12 10/15, w18.02, w13 1/15).
+Huwag banggitin ang "pioneer school" sa pahayag: "Base sa referensya natin" lang.
+-->
+
+- **Pambungad:** nasa espirituwal na digmaan ang bayan ni Jehova. Si Satanas ang kaaway, at isa sa sandata niya ang "espiritu ng sanlibutan" (1Co 2:12). Ang depensa: ang banal na espiritu ng Diyos at ang bunga nito (Gal 5:22, 23). → Seksiyon 1 at 3 (Ju 16:33).
+- **Ano ang espiritu ng sanlibutan:** ang dalawang "espiritu" sa 1Co 2:12; Efe 2:2, 3: may "awtoridad" ito at "umiimpluwensiya ngayon" sa mga tao (Ju 8:44; 1Ju 3:8, 10). Nag-uugat ito sa puso at isip (Kaw 4:23). → Seksiyon 1, sub-point 1 (Ju 8:44; Efe 2:1-3).
+- **Mga kasama** (Awit 26:4; 119:37; 1Co 15:33) **at social media/forum** (Kaw 22:1; Ecl 10:1; Efe 5:15, 16): ang pinipili nating kasama, online man, ay humuhubog sa pananaw natin. → Seksiyon 2, pulitika sa social media at 1Ju 2:15, 16.
+- **Libangan:** may ipinapakita tungkol sa atin ang pinipili nating libangan; ginagamit ni Satanas ang babasahín, pelikula, musika at video game (Awit 97:10; w13 1/15 14-15 ¶11-15); pagkukunwari ang maruming libangan (Isa 52:11). → Seksiyon 2, "pagnanasa ng mga mata" (Luc 4:5-8) at 1Ju 2:15, 16.
+- **Materyal na bagay:** 1Ti 6:8-10; kailangang laging mapagbantay para manatiling balanse. → Seksiyon 2, materyalismo (Mat 8:20; Mat 6:31-33; 1Ti 6:8).
+- **Pananamit at pag-aayos:** 1Ti 2:9, 10; makikita rito kung may "awtoridad" sa atin ang espiritu ng sanlibutan; ang taong mas inuuna ang "mga karapatan" niya (Fil 4:5; 1Pe 5:6). → Seksiyon 3, iwasang gawing idolo ang mga sikat (gaya ng pagkopya sa itsura nila).
+- **Pangwakas na tanong:** bakit dapat patuloy na labanan ang espiritu ng sanlibutan? (Ju 16:33; Jud 3) → Seksiyon 3, pagkatapos ng Ju 16:33.
+- **Hindi para sa pahayag na ito:** "Ang Bahagi Mo Para Mapanatiling Malinis ang Kongregasyon" (imoralidad, apostasya, pag-uulat sa mga elder): pang-payunir at pang-kongregasyon, hindi para sa public talk na may bisita.
+
+### w12 10/15 p. 13 ¶4 — "hangin" na nakapalibot sa atin (pt14 ref)
+
+Artikulo "Anong Uri ng Espiritu ang Ipinakikita Mo?", p. 12-16 (wol 2012765). Maikling sipi:
+
+> "Ano ang 'espiritu ng sanlibutan'? Ito rin ang espiritung binanggit sa Efeso 2:2 … Ang 'hangin' na ito ay ang espiritu, o saloobin, ng sanlibutan. Nakapalibot ito sa atin gaya ng literal na hangin. Halimbawa, maraming tao sa ngayon ang may saloobing gaya ng 'Ayoko ng dinidiktahan ako!' o, 'Ipaglaban mo ang iyong karapatan!'"
+
+Lumang wording ng Efe 2:2 ang sinipi sa artikulo; gamitin ang eksaktong NWT sa Bible Texts sa ibaba.
+
+### w18.02 p. 19 ¶4-5 — "Ano ang Ibig Sabihin ng Pagiging Taong Espirituwal?" (pt14 ref)
+
+> ¶4: "Tinutukoy ni Pablo ang ganitong takbo ng kaisipan bilang 'ang espiritu na kumikilos ngayon sa mga anak ng pagsuway.' (Efe. 2:2) Iniimpluwensiyahan ng espiritung iyan ang mga tao na basta sumunod na lang sa karamihan at magpokus sa laman. Dahil dito, ginagawa ng nakararami ang sa tingin nila ay tama at wala silang pakialam sa mga pamantayan ng Diyos."
+
+¶5: ang taong pisikal ay gumagawa ng "mga gawa ng laman" (Gal 5:19-21). Tugma ito sa sub-point "Hinihimok nito ang mga tao na maghimagsik laban sa mga pamantayan ni Jehova (Gal 5:19-21)."
+
+### w13 1/15 p. 14-15 ¶11-12 — libangan (pt14 ref)
+
+Artikulo "Huwag Hayaan ang Anuman na Mailayo Ka kay Jehova". Maikling sipi:
+
+> ¶11: "Hindi sinasabi ng Bibliya na masamang magsaya … Pero kung hindi ka mag-iingat, ang paglilibang ay maaaring maglayo sa iyo kay Jehova. … May dalawang bagay na puwede mong ikapahamak—ang uri ng libangang pinipili mo at ang dami ng panahon na ginugugol mo rito."
+>
+> ¶12: "Inuudyukan ka ba nito na maging marahas, makipagpaligsahan, o ipagmalaki ang iyong bansa?"
+
+Ang "ipagmalaki ang iyong bansa" ay nagdudugtong sa libangan at sa pagiging neutral (Seksiyon 2).
+
 ---
 
 ## Bible Texts
@@ -164,6 +207,24 @@ Exact NWT Tagalog text (provided by user — never paraphrase; footnote markers 
 > 15 Huwag ninyong ibigin ang sanlibutan o ang mga bagay na nasa sanlibutan. Kung iniibig ng sinuman ang sanlibutan, wala siyang pag-ibig sa Ama;
 > 16 dahil ang lahat ng bagay sa sanlibutan—ang pagnanasa ng laman at pagnanasa ng mga mata at pagyayabang ng mga pag-aari—ay hindi nagmumula sa Ama, kundi nagmumula sa sanlibutan.
 
+### Added Dec 3, 2026 (exact NWT column crops; outline-cited texts except 1Co 2:12)
+
+**Juan 8:44** (p. 1641)
+> 44 Kayo ay mula sa inyong amang Diyablo, at gusto ninyong gawin ang mga kagustuhan ng inyong ama. Mamamatay-tao siya nang siya ay magsimula, at hindi siya nanindigan sa katotohanan, dahil wala sa kaniya ang katotohanan. Nagsisinungaling siya dahil iyon ang personalidad niya, dahil isa siyang sinungaling at siya ang ama ng kasinungalingan.
+
+**Efeso 2:1-3** (p. 1790)
+> 1 Isa pa, binuhay kayo ng Diyos, kahit patay kayo dahil sa inyong mga pagkakamali at kasalanan,
+> 2 na ginagawa ninyo noon gaya ng mga tao sa sistemang ito, ayon sa kagustuhan ng tagapamahala na may awtoridad sa hanging umiimpluwensiya ngayon sa mga masuwayin.
+> 3 Oo, kasama natin sila dati at namumuhay tayong lahat kaayon ng pagnanasa ng ating laman. Ginagawa natin ang mga bagay na hinahangad ng ating laman at isip, at mula pa nang isilang tayo, karapat-dapat na tayo sa poot ng Diyos, gaya ng lahat ng iba pa.
+
+**1 Timoteo 6:8** (p. 1823; v. 9-10 for context, pt14)
+> 8 Kaya maging kontento na tayo kung mayroon tayong pagkain at damit.
+> 9 Pero ang mga determinadong yumaman ay nahuhulog sa tukso at sa bitag at sa maraming walang-saysay at nakapipinsalang pagnanasa, na nagbubulusok sa mga tao sa pagkapuksa at kapahamakan.
+> 10 Dahil ang pag-ibig sa pera ay ugat ng lahat ng uri ng nakapipinsalang bagay, at dahil sa pagpapadala sa pag-ibig na ito, ang ilan ay nailihis sa pananampalataya at dumanas ng maraming kirot.
+
+**1 Corinto 2:12** (p. 1745; not in the S-34 outline: explain only, don't read)
+> 12 Ngayon ay tinanggap natin, hindi ang espiritu ng sanlibutan, kundi ang espiritu na mula sa Diyos, para maunawaan natin ang mga bagay na maykabaitang ibinigay sa atin ng Diyos.
+
 **Still pending (optional — quoted indirectly in the script):** Juan 13:14, 15; Juan 15:12, 13; 2 Corinto 4:17, 18; 1 Juan 5:19; Juan 14:30; Mateo 8:20; Lucas 4 replies (script uses the w13 8/15 renderings).
 
 ---
@@ -194,3 +255,10 @@ No image — the S-34-TG Blg. 11 outline has no artwork.
 - `docs/talks/30min/11-hindi-bahagi-ng-sanlibutan/v2/index.md`, next to v1 for comparison. Built from a full review (all 25 items applied): exact NWT for every quoted verse (Mat 8:20, Ju 14:30, Luc 4:3-12 were old wording in v1), all 4 headings spoken, every outline bullet highlighted once, the missing "espiritu ng sanlibutan" sub-point restored, section 4 expanded, Ju 16:33 and 1Ju 5:3, 4 explained, normal spoken prose (6 `{pause}`), Canada examples, no named brother. ~3,146 spoken words (~27 min).
 - Spots for Jayr's own examples: section 2 (nagbawas ng oras sa trabaho), section 3 pagkapoot (who helped him settle in Canada), section 3 after Ju 16:33 (a real moment of not retaliating).
 - lv 52 (kahon) and w11 1/15 are not stored; v2 attributes nothing to them.
+
+### pt14 Yunit 7 (B) review (Dec 3, 2026)
+
+- v1 already has the "hangin" idea (Efe 2:2 as "wind chill") and social-media politics; v2 has Ju 8:44 and Gal 5. Neither has libangan, 1Ti 6:8-10, mga kasama, or pananamit.
+- Strongest additions, if Jayr wants them in a script: (1) w12 10/15 ¶4's two attitudes, "Ayoko ng dinidiktahan ako!" / "Ipaglaban mo ang iyong karapatan!", as the modern face of Efe 2:2 (Seksiyon 1); (2) w13 1/15 ¶11-12's two checks on libangan, uri at dami ng panahon (Seksiyon 2, after Luc 4:5-8); (3) 1Ti 6:9-10 as explanation only behind 1Ti 6:8 (Seksiyon 2).
+- Talks read only outline texts: 1Co 2:12, Kaw 4:23, Awit 119:37, 1Co 15:33, 1Ti 2:9, 10 are background, never extra readings.
+- **This Sunday (Dec 6) Watchtower, w26.09 "Huwag Magpaimpluwensiya sa “Espiritu ng Sanlibutan”"**, covers the same topic. Its answer script is `docs/watchtower/espiritu-ng-sanlibutan/`; reuse its ideas here once it has been studied.

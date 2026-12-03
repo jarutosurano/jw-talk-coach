@@ -4,6 +4,16 @@ All notable changes to this project will be documented in this file.
 
 ---
 
+## [4.70.2] - 2026-12-03
+
+### Outline 11: pioneer book Yunit 7 (B) "Labanan 'ang Espiritu ng Sanlibutan'"
+
+**Added:**
+- `talks/30min/11-hindi-bahagi-ng-sanlibutan/outline.md`: full review of pt14 Yunit 7 (B) mapped to the outline's sections (own summary only, since pt14 is not public); short excerpts from its three references, w12 10/15 p. 13 ¶4 ("hangin": "Ayoko ng dinidiktahan ako!"), w18.02 p. 19 ¶4-5 (Efe 2:2, Gal 5:19-21) and w13 1/15 ¶11-12 (libangan); exact NWT for Ju 8:44, Efe 2:1-3, 1Ti 6:8-10 and 1Co 2:12; notes on what v1/v2 already cover, the three strongest additions, and a pointer to this week's w26.09 Watchtower on the same topic. Scripts not changed.
+- `runbooks/reference-library.md`: rows for w_TG_201802.pdf, w12.10.15 and w13.01.15 (stored locally, git-ignored).
+
+---
+
 ## [4.70.1] - 2026-12-03
 
 ### Pioneer textbook (pt14) stored locally
