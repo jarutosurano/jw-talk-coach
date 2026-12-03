@@ -4,6 +4,15 @@ All notable changes to this project will be documented in this file.
 
 ---
 
+## [4.70.1] - 2026-12-03
+
+### Pioneer textbook (pt14) stored locally
+
+**Added:**
+- `runbooks/reference-library.md`: row for pt14 "‘Lubusang Isagawa ang Iyong Ministeryo’" (Pioneer Service School textbook), copied from the JW Library app into the git-ignored `reference/books/pt14_TG/`, with how its text was decoded. The book itself is not committed.
+
+---
+
 ## [4.70.0] - 2026-12-03
 
 ### Midweek Dec 4 (Ezekiel 1-2) and Watchtower Dec 6

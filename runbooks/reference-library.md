@@ -26,6 +26,7 @@ Full copyrighted JW publication PDFs are stored here for research/citation. This
 | mwb | Workbook Para sa Pulong — Setyembre-Oktubre 2026 (Sep 7–Nov 1; Jeremias 32-48) | `mwb_TG_202609.pdf` + `mwb-rtf/202609/*.rtf` |
 | mwb | Workbook Para sa Pulong — Nobyembre-Disyembre 2026 (Nov 2–Ene 3; Jeremias 49–Ezekiel 10) | `mwb_TG_202611.pdf` + `mwb-rtf/202611/*.rtf` |
 | S-34 | Public talk outline Blg. 21 "Pahalagahan ang Papel Mo Bilang Sakop ng Kaharian" (30 min, 4/18). Speaker outline, not on jw.org; stored Nov 2, 2026. Its first point uses the same Dan 2:44 + Mat 6:9, 10 as lmd apendise A #21 | `s34/S-34_TG_021.docx` + `.txt` |
+| pt14 | ‘Lubusang Isagawa ang Iyong Ministeryo’—2 Timoteo 4:5 (Pioneer Service School textbook; 39 documents). Copied Dec 3, 2026 from the JW Library app's data folder (`~/Library/Containers/<uuid>/Data/Library/Publications/pt14_TG`; the app needs Full Disk Access). Text decoded with the jwpub key (SHA-256 of `231_pt14_2023` XOR the known mask, AES-128-CBC, zlib) | `pt14_TG/pt14_TG.db` (encrypted) + `pt14_TG/pt14_TG.txt` (~26,500 words) |
 
 **Workbook (mwb) tip:** `_00` is the first week, not a cover file (`202609_00` = Sep 7-13, `202611_00` = Nov 2-8).
 Read text from the RTF conversions in `reference/books/mwb-rtf/txt/`
