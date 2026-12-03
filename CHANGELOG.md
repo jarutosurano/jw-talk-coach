@@ -4,6 +4,15 @@ All notable changes to this project will be documented in this file.
 
 ---
 
+## [4.70.3] - 2026-12-03
+
+### Blg. 11 v1: the model speaker's exact script
+
+**Changed:**
+- `docs/talks/30min/11-hindi-bahagi-ng-sanlibutan/index.md`: at Jayr's request, back to the model delivery word for word, including its own clinic/lechon intro (Jayr: the winter intro is good, but he delivers the native Taglish more naturally). Removed Claude's additions: the winter intro, the Efe 2:2 paragraph, the Ju 14:30 callback and the layover illustration. Kept the tema line after Ju 17:16, exact NWT readings and the mis-hearing fixes. ~3,440 words incl. readings.
+
+---
+
 ## [4.70.2] - 2026-12-03
 
 ### Outline 11: pioneer book Yunit 7 (B) "Labanan 'ang Espiritu ng Sanlibutan'"

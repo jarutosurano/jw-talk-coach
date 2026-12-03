@@ -12,21 +12,31 @@ title: '"Hindi Bahagi ng Sanlibutan"—Bilang Pagtulad kay Kristo'
     Talakayin ang halimbawa ni Kristo. Tulungan ang mga tagapakinig na maunawaan ang praktikal na mga paraan kung paano magiging hindi bahagi ng sanlibutan, gamit ang lokal na mga halimbawa hangga't maaari.
 
 !!! note "Tungkol sa script na ito"
-    Halos eksaktong wording ng isang recorded na model delivery ng outline na ito, para gayahin ang natural na Tagalog/Taglish. Inayos lang ang mga maling narinig sa transcript at ilang maling reference. Bago: ang intro (winter), ang Efeso 2:2, at ang layover sa dulo. Ang binasang mga teksto ay eksaktong NWT.
+    Halos eksaktong wording ng isang recorded na model delivery ng outline na ito, para gayahin ang natural na Tagalog/Taglish. Inayos lang ang mga maling narinig sa transcript at ilang maling reference. Pati ang intro (klinik) ay sa kaniya; dinagdag lang ang linya ng tema pagkatapos ng Juan 17:16. Ang binasang mga teksto ay eksaktong NWT.
 
 ---
 
 ## INTRO
 
-Natatandaan pa po ba ninyo ang una ninyong winter dito sa Canada? O kung dito kayo lumaki, ang pinakamalamig na araw na naranasan ninyo? Minus 30 with wind chill. Naghihintay ka ng bus, at parang tumatagos ang lamig hanggang buto.
+Bulay-bulayin natin ito, mga kapatid. Imagine natin, tayo yung nandoon sa sitwasyon. So, nagpunta tayo sa isang klinik para magpa-check-up, kasi hindi okay yung pakiramdam natin.
 
-Pero pansinin po natin ito. Ang bangko sa bus stop, kasinlamig ng hangin. Ang poste, kasinlamig ng hangin. Ang nakaparadang kotse, kasinlamig din. Pero ikaw na nakatayo sa tabi nila, ang loob ng katawan mo ay mga 37 degrees pa rin. Bakit? Kasi buháy ka. Ang mga bagay na walang buhay, sumusunod sa temperatura ng paligid. Ang may buhay, may sariling init.
+Sabi ng doktor sa atin: "Huwag ka munang kumain ng matatabang pagkain. Bawal muna. Matatamis na pagkain, bawal din. Maalat na pagkain, bawal din. O kahit anong alak, bawal muna. At bawal ka munang magpuyat. Magpahinga ng marami."
 
-Pero alam din natin: kapag matagal tayo sa labas nang walang proteksiyon, unti-unting papasok ang lamig. At ang delikado, kadalasan hindi natin ito namamalayan.
+At siyempre, gusto nating gumaling. So, naging health conscious tayo bigla. Kaya nakinig tayo, at dedicated tayong sumunod sa payo ng doktor. Medyo mahaba yung naging sesyon para makita yung findings sa atin. Kaya paglabas natin sa klinik, gutom na tayo.
 
-Ganiyan din po yung mundo natin ngayon. May sarili rin itong ihip ng hangin. Apply natin ito sa entertainment, sa lifestyle, o sa ibang aspekto ng buhay. Ang inaalok sa atin, ano yung madali? Masaya, madali, masarap. But deep inside, mapanganib yung mga ganitong klaseng aspekto sa ating buhay. Sabi nila, deserve mo yan. You only live once. O, ako muna. At yung karamihan, sumusunod na lang sa temperatura ng paligid.
+Ngayon, ano agad ang nakita natin paglabas natin ng klinik? Mga pagkain. Lechon, liempo, sisig, pares. At siyempre, masarap yan. Meron pang kasamang soft drinks.
 
-Hindi natin maiiwasan ang mundong ito, gaya ng hindi natin maiiwasan ang winter. Kailangan pa rin nating magtrabaho, mag-aral, at lumabas sa ministeryo. Kaya dapat ba tayong maging parte ng ganitong klaseng mundo? Meron kaya tayong kakayahan na magkaroon ng ibang choice, bukod sa alok ng sistemang ito?
+Ngayon, yun yung mga choice na madali. Ano sana ang gusto natin? Ano ba ang para sa health conscious? Salad, mixed vegetables. Yun yung choice na mahirap.
+
+Kailangan mo nang kumain. Gutom ka na. Kaya ang ginawa mo: "Sige, ngayon lang naman." Kailangan nating kumain kasi gutom na. Kumuha ka ng pera mo. Bumili ka ng lechon, liempo, o kaya chicken wings. Tapos umuwi ka. Pagdating mo sa bahay, nanood ka ng TV habang kinakain mo yun, at uminom ka ng soft drinks.
+
+Tanong: gagaling pa ba tayo sa ating sakit? Mag-i-improve ba yung ating health doon? Alam natin, hindi.
+
+Pero baka meron tayong nakakaligtaang mas mahalagang tanong. Bakit ganoon? Bakit parang wala tayong ibang choice? Bakit parang yung mas promoted sa atin ay yung alam nating mas makakasama para sa atin? Bakit ganoon yung sistema?
+
+Tingnan natin sa ibang aspekto ng buhay. Apply natin ito sa entertainment, sa lifestyle, o sa ibang aspekto ng buhay. Ang inaalok sa atin, ano yung madali? Masaya, madali, masarap. But deep inside, mapanganib yung mga ganitong klaseng aspekto sa ating buhay. Sabi nila: "Deserve mo yan." "You only live once." O, "Ako muna."
+
+Dapat ba tayong maging parte ng ganitong klaseng mundo? Meron kaya tayong kakayahan na magkaroon ng ibang choice, bukod sa alok ng sistemang ito?
 
 ---
 
@@ -49,9 +59,7 @@ Bakit kaya ganoon yung ipinanalangin ni Jesus? Kasi kung titingnan natin yung 1 
 
 Gusto ba ng Diyos ng kamatayan? Gusto ba ng Diyos ng pagdurusa? Gusto ba niya ng pagkakasakit? Hindi, hindi. Pero si Satanas mismo, siya ang kumokontrol sa mundo ngayon. Siya ang humuhubog dito, at pinopromote niya ito sa mga tao.
 
-Kaya sa Efeso 2:2, tinawag siyang "tagapamahala na may awtoridad sa hanging umiimpluwensiya ngayon sa mga masuwayin." Base sa referensya natin, ang espiritu ng sanlibutan ay parang hanging puwede nating malanghap. Iyan ang wind chill ng mundong ito. Sinasabi rin doon na dati, patay ang mga Kristiyanong iyon dahil sa kanilang mga pagkakamali at kasalanan, noong namumuhay sila "gaya ng mga tao sa sistemang ito." Pero sabi ni Pablo: "binuhay kayo ng Diyos."
-
-Si Satanas ang gumagawa ng mga trend para maging malayo ang mga tao sa tunay na Diyos, o kaya maging hiwalay, o direktang gawin yung kabaligtaran ng pamantayan ng Diyos na Jehova.
+Siya ang gumagawa ng mga trend na maging malayo ang mga tao sa tunay na Diyos, o kaya maging hiwalay, o direktang gawin yung kabaligtaran ng pamantayan ng Diyos na Jehova.
 
 Oo, nandito tayo ngayon sa mundong ito. Pero ayaw natin maging part nito. Ayaw natin maging bahagi nito. Paano kaya natin magagawa?
 
@@ -103,7 +111,7 @@ Pero na-observe ba natin sa ating mga pioneer sa ating kongregasyon? O kahit sa 
 
 ### Impluwensiya ng sanlibutan
 
-Yung unang dalawa: politika at materyal na mga bagay. Napakagandang example ng ating Panginoong Jesus. Tingnan natin yung ikatlo. Nagpakontrol kaya, o hinayaan kaya ni Jesus na ma-impluwensiyahan siya? Hindi. Kasi yun mismo yung sinasabi doon sa Juan 14:30. Sabi niya, "wala siyang kontrol sa akin." Ang tinutukoy niya, si Satanas. Walang kontrol si Satanas sa kanya. Nasa parehong lamig si Jesus, pero hindi siya lumamig.
+Yung unang dalawa: politika at materyal na mga bagay. Napakagandang example ng ating Panginoong Jesus. Tingnan natin yung ikatlo. Nagpakontrol kaya, o hinayaan kaya ni Jesus na ma-impluwensiyahan siya? Hindi. Kasi yun mismo yung sinasabi doon sa Juan 14:30. Sabi niya, "wala siyang kontrol sa akin." Ang tinutukoy niya, si Satanas. Walang kontrol si Satanas sa kanya.
 
 Ngayon, mga kapatid at mga kaibigan, maganda mabasa natin yun, nandito sa 1 Juan 2:15, 16. Unang Juan, chapter 2, verses 15 and 16.
 
@@ -236,10 +244,6 @@ Sino ang mananatili? Oo, ang gumagawa ng kalooban ng Diyos.
 Kaya ito yung payo sa atin. Ngayon pa lang, lagi tayong maging determinado na gawin kung ano ang kalooban ng Diyos. I-align natin yung mga principles natin. Iwasan ang mga alok ng sanlibutan.
 
 Yung ating efforts na labanan at daigin yung sanlibutang ito ay napakahalaga para kay Jehova. Marami man tayong naisakripisyo na, o isasakripisyo pa lang, pagpapalain ito ng Diyos na Jehova.
-
-Aminin natin, minsan parang gusto na nating pumitik ng daliri at nasa Paraiso na tayo bukas. Hindi tayo bahagi ng sanlibutang ito, kaya natural lang na parang wala tayo sa tamang lugar. Isipin ninyo ang isang mahabang layover sa airport. Dalawang pasahero, parehong delayed ang flight. Ang isa, maghapong nakatitig sa departure board at nagrereklamo. Ang isa naman, tinawagan ang pamilya niya, tinulungan ang isang lola na hanapin ang gate niya, at nag-share pa ng baon. Iisang eroplano ang sinakyan nila pagkatapos. Pero isa lang ang nakagamit nang husto sa layover.
-
-Ganiyan po tayo. Huwag tayong masyadong nakatitig sa gusto nating puntahan, na nakakalimutan na nating gamitin nang husto kung nasaan tayo ngayon. Ipaubaya natin kay Jehova ang hindi natin kontrolado. At sa bawat lugar na dinadaanan natin, mag-iwan tayo ng kaunting kabutihan.
 
 At sabi dito sa ating huling teksto, sa 2 Corinto 4:18: "Dahil ang mga bagay na nakikita ay pansamantala, pero ang mga bagay na di-nakikita ay walang hanggan."
 
