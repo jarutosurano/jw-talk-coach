@@ -43,6 +43,7 @@ nav:
   - Home: index.md
   - Talks:
     - 10-Minute:
+      - Sumabay sa Makalangit na Karo ni Jehova: talks/10min/1204-sumabay-sa-makalangit-na-karo-ni-jehova/index.md
       - Huwag Huminto sa Paglilingkod kay Jehova Kapag May Problema: talks/10min/1127-huwag-huminto-sa-paglilingkod-kay-jehova/index.md
       - Ang Normal na Reaksiyon Kapag May Di-magandang Nangyari: talks/10min/1120-ang-normal-na-reaksiyon-kapag-may-di-magandang-nangyari/index.md
       - Huwag Tularan si Zedekias: talks/10min/1113-huwag-tularan-si-zedekias/index.md
@@ -73,6 +74,7 @@ nav:
       - 'Security Training — Blg. 2: Pagharap sa mga Seryosong Banta sa Seguridad': talks/30min/s289-security-training-blg2/index.md
   - Watchtower:
     - Nov 2026:
+      - 'Huwag Magpaimpluwensiya sa "Espiritu ng Sanlibutan"': watchtower/espiritu-ng-sanlibutan/index.md
       - Ipinapakita ng Kaayusan sa Pagkasaserdote ang Pag-ibig ni Jehova: watchtower/kaayusan-sa-pagkasaserdote/index.md
       - 'Pangangaral sa "Lahat ng Wika ng mga Bansa"': watchtower/pangangaral-sa-lahat-ng-wika-ng-mga-bansa/index.md
       - 'Kung Paano Magkakaroon ng "Masunuring Puso"': watchtower/kung-paano-magkakaroon-ng-masunuring-puso/index.md
@@ -96,6 +98,8 @@ nav:
     - Roma 12:11 — Zoom Ministry: field-ministry/0311-roma-12-11-zoom/index.md
     - Guidelines: field-ministry/guidelines/index.md
   - Espirituwal na Hiyas:
+    - Dec 2026:
+      - Ezekiel 1-2: espirituwal-na-hiyas/1204-ezekiel-1-2/index.md
     - Nov 2026:
       - Panaghoy 3-5: espirituwal-na-hiyas/1127-panaghoy-3-5/index.md
       - Panaghoy 1-2: espirituwal-na-hiyas/1120-panaghoy-1-2/index.md
@@ -117,6 +121,8 @@ nav:
       - Isaias 38-40: espirituwal-na-hiyas/0227-isaias-38-40/index.md
       - Isaias 33-35: espirituwal-na-hiyas/0213-isaias-33-35/index.md
   - CBS:
+    - Dec 2026:
+      - Nov 30-Dec 6: cbs/1204-wcg-kabanata-19/index.md
     - Nov 2026:
       - Nov 23-29: cbs/1127-wcg-kabanata-18/index.md
       - Nov 16-22: cbs/1120-wcg-kabanata-17/index.md

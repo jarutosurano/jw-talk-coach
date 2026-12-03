@@ -4,6 +4,24 @@ All notable changes to this project will be documented in this file.
 
 ---
 
+## [4.70.0] - 2026-12-03
+
+### Midweek Dec 4 (Ezekiel 1-2) and Watchtower Dec 6
+
+**Added:**
+- `docs/talks/10min/1204-sumabay-sa-makalangit-na-karo-ni-jehova/` (+ `talks/10min/…/outline.md`, `summary.md`): video talk "Sumabay sa Makalangit na Karo ni Jehova" (video *Introduksiyon sa Ezekiel*, 4:11). Transport-truck hook carried to the conclusion; Ez 1:16-18, 20, 26 read, the 1:28 rainbow for rr ¶24's "Diyos ng kapayapaan"; collage picture with caption. ~700 spoken words, ≈10 min with the video. The after-video answers follow the English narration; check them against the Tagalog video.
+- `docs/espirituwal-na-hiyas/1204-ezekiel-1-2/` (+ outline): Tanong 1 on the four faces (rr kab. 4 ¶5, 13-14), 10 gems from Ez 1:3 and 2:1-10 (none of the talk's verses), 3 handang sagot (1:3, 2:8, 2:5).
+- `docs/cbs/1204-wcg-kabanata-19/` (+ outline): wcg kabanata 19, Jepte at ang anak niyang babae. Exact NWT crops (Hukom 10-11, Gen 28, Deut 23, Awit 15); the older-edition wording in w16/w17 is not used.
+- `docs/watchtower/espiritu-ng-sanlibutan/` (+ outline): "Huwag Magpaimpluwensiya sa 'Espiritu ng Sanlibutan'" (w26.09 p. 26-31), study Nov 30–Dec 6.
+
+**Changed:**
+- `mkdocs.yml`: new `Dec 2026` groups for Hiyas and CBS (meeting date Dec 4); the Watchtower sits at the top of `Nov 2026` (its study week starts in November, publishing rule 2).
+- `runbooks/reference-library.md`: NWT page rows (Ezekiel 1-3, Hukom 10-12, Gen 28-29, Deut 23-24, Awit 14-16, Efeso 1-2, Colosas 2-3), the wol week docid for Nov 30–Dec 6, and two stored-article rows (wcg19, w26.09).
+
+All four were red-teamed by separate reviewers who ran their own NWT crops; every must-fix and should-fix item was applied.
+
+---
+
 ## [4.69.0] - 2026-12-02
 
 ### Blg. 11 v1: back to the model speaker's own wording

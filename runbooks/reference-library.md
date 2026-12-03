@@ -33,7 +33,7 @@ Read text from the RTF conversions in `reference/books/mwb-rtf/txt/`
 text and reference paragraph verbatim. To regenerate:
 `textutil -convert txt -output txt/NAME.txt 202609/NAME.rtf`. Use the PDF only to pull
 pictures (`pdfimages -j -f PAGE -l PAGE`). The PDF pictures are small (~356 px wide); for a talk picture,
-take the 1200 px copy from wol instead: find the week's page by phrase search (Nov 2-8, 2026 = doc `202026401`; the docids run in week order, so Nov 9-15 = `202026402`, Nov 23-29 = `202026404`; its `/tl/wol/pc/r27/lp-tg/<docid>/N/0` links resolve each printed reference to its article),
+take the 1200 px copy from wol instead: find the week's page by phrase search (Nov 2-8, 2026 = doc `202026401`; the docids run in week order, so Nov 9-15 = `202026402`, Nov 23-29 = `202026404`, Nov 30–Dec 6 = `202026405`; its `/tl/wol/pc/r27/lp-tg/<docid>/N/0` links resolve each printed reference to its article),
 grep its HTML for `/tl/wol/mp/r27/lp-tg/mwb26/2026/NNN` links, and download them (the larger file is the picture).
 
 ### Reading Exact Bible Text (`nwt-bagong-sanlibutang-salin.pdf`)
@@ -113,6 +113,9 @@ phrase, then locate the page via its running header (e.g. `GENESIS 21:32-22:14`)
 | Hukom 5:28–9:3 (6:12-25 / 6:26-40 / 7:1-15 / 7:16–8:4 / 8:5-22 / 8:23–9:3) / Hebreo 11:32-34 | 415-421 (416 / 417 / 418 / 419 / 420 / 421) / 1848 |
 | Hebreo 4:8–5:9 / 5:10–7:11 / 7:12–8:3 / Malakias 1:13–2:11 / Awit 85:13–86:17 / 103:13–104:9 | 1838 / 1839-1840 / 1841 / 1478 / 935 / 950 |
 | Ezekiel 33:6-19 / Roma 8:16-33 / 1 Juan 1:10–2:17 / 3:8–4:1 / 4:2-19 | 1342 / 1730 / 1871 / 1873 / 1874 |
+| Ezekiel 1:1-20 / 1:21–2:8 / 2:9–3:18 | 1292 / 1293 / 1294 |
+| Hukom 10:1–11:1 / 11:2-19 / 11:20-36 / 11:37–12:11 / Genesis 28:20–29:16 / Deuteronomio 23:21–24:12 / Awit 14:6–16:10 | 425 / 426 / 427 / 428 / 84 / 347 / 866 |
+| Efeso 1:12–2:7 / Colosas 2:17–3:12 | 1790 / 1806 |
 
 **Always still strip footnote markers** — single lowercase letters trailing a word
 (`bisiga` → `bisig`, `kami.c` → `kami.`) — and drop any stray cross-reference digits that
@@ -160,5 +163,7 @@ text stays local. Only short cited excerpts go into committed research/outline f
 | w24.01 / w21.08 / w11 | "Mahal na Mahal Ka ni Jehova" (p. 26-31; wol 2024245) + "Maghihintay Ka Ba kay Jehova?" (p. 8-13; wol 2021520) + w11 9/15 "Si Jehova ang Aking Bahagi" (p. 7-11; wol 2011682, ¶12: Jeremias "patuloy siyang naglingkod") | 10-min talk Nov 27 "Huwag Huminto sa Paglilingkod kay Jehova Kapag May Problema" |
 | wcg18 | wcg Kabanata 18 (Gideon) — Alamin + Tingnan Din references (it "Sebada" ¶7, it "Sungay, Tambuli" ¶4, w04 10/15 16 ¶9-10, w05 4/15 32, w00 8/1 16-18 ¶11-15, ijwis artikulo 13) | CBS Nov 23-29 |
 | w26.09 | "Ipinapakita ng Kaayusan sa Pagkasaserdote ang Pag-ibig ni Jehova" (p. 20-25) | Watchtower Nov 23-29 |
+| wcg19 | wcg Kabanata 19 (Jepte at anak niyang babae) — Alamin + Tingnan Din references (it "Jepte", w17.04 4 ¶6, w16.04 5-9) | CBS Nov 30–Dec 6 |
+| w26.09 | "Huwag Magpaimpluwensiya sa 'Espiritu ng Sanlibutan'" (p. 26-31) | Watchtower Nov 30–Dec 6 |
 
 **Note:** `lmd apendise A` (used for 5/10-min talk assignments) is the sample-presentation topic list in the lmd book — each numbered item is a one-line theme + cited scriptures (not a paragraph). E.g., `#18. Inihula ni Jesus ang mga pangyayaring nakikita natin ngayon.—Mat. 24:3, 7, 8, 14; Luc. 21:10, 11.`
