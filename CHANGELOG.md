@@ -4,6 +4,15 @@ All notable changes to this project will be documented in this file.
 
 ---
 
+## [4.70.4] - 2026-12-03
+
+### Outline 11: indentation fixed
+
+**Changed:**
+- `talks/30min/11-hindi-bahagi-ng-sanlibutan/outline.md`: the outline's bullets now nest exactly as in the S-34 docx (four levels). Before, Section 2 read as five equal points; it has three (politika, materyalismo, impluwensiya), with Lucas 4 and "Salita ng Diyos" nested under the third. Sections 1, 3 and 4 were also partly flattened.
+
+---
+
 ## [4.70.3] - 2026-12-03
 
 ### Blg. 11 v1: the model speaker's exact script
