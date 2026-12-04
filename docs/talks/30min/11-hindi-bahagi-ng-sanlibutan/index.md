@@ -12,7 +12,7 @@ title: '"Hindi Bahagi ng Sanlibutan"—Bilang Pagtulad kay Kristo'
     Talakayin ang halimbawa ni Kristo. Tulungan ang mga tagapakinig na maunawaan ang praktikal na mga paraan kung paano magiging hindi bahagi ng sanlibutan, gamit ang lokal na mga halimbawa hangga't maaari.
 
 !!! note "Tungkol sa script na ito"
-    Halos eksaktong wording ng isang recorded na model delivery ng outline na ito, para gayahin ang natural na Tagalog/Taglish. Inayos lang ang mga maling narinig sa transcript at ilang maling reference. Pati ang intro (klinik) ay sa kaniya; dinagdag lang ang linya ng tema pagkatapos ng Juan 17:16. Ang binasang mga teksto ay eksaktong NWT.
+    Halos eksaktong wording ng isang recorded na model delivery ng outline na ito, para gayahin ang natural na Tagalog/Taglish. Inayos lang ang mga maling narinig sa transcript at ilang maling reference. Pati ang intro (klinik) ay sa kaniya; dinagdag lang ang linya ng tema pagkatapos ng Juan 17:16. Ang binasang mga teksto ay eksaktong NWT. Naka-italic: mga idinagdag mula sa Bantayan w26.09 "Huwag Magpaimpluwensiya sa 'Espiritu ng Sanlibutan'" (¶5, 9, 12, 13, 17); puwedeng alisin o gamitin.
 
 ---
 
@@ -61,6 +61,10 @@ Gusto ba ng Diyos ng kamatayan? Gusto ba ng Diyos ng pagdurusa? Gusto ba niya ng
 
 Siya ang gumagawa ng mga trend na maging malayo ang mga tao sa tunay na Diyos, o kaya maging hiwalay, o direktang gawin yung kabaligtaran ng pamantayan ng Diyos na Jehova.
 
+*Base sa referensya natin, ikinumpara ni apostol Pablo ang espiritu ng sanlibutan sa hangin, sa Efeso 2:2. Parang hangin na may polusyon: nakakasama sa atin, madaling malanghap, at nasa paligid lang natin. Kaya puwede tayong maimpluwensiyahan nito nang hindi natin namamalayan.*
+
+*Halimbawa, binabale-wala na ng marami ang sinasabi ng Diyos na tama at mali. Kung hindi tayo mag-iingat, baka unti-unti na nating matanggap ang mga bagay na kinapopootan natin noon. Pero laging para sa ikabubuti natin ang mga pamantayan ni Jehova, at hindi naluluma ang mga iyon.*
+
 Oo, nandito tayo ngayon sa mundong ito. Pero ayaw natin maging part nito. Ayaw natin maging bahagi nito. Paano kaya natin magagawa?
 
 ---
@@ -95,6 +99,8 @@ Ngayon, yun yung sa politika. Paano naman naging example ang ating Panginoong Je
 Ano yung example na ipinakita doon ni Jesus? Hindi siya nagpakapagod sa trabaho para lang makapag-ipon at magkaroon ng sarili niyang matitirahan, o makipag-away man lang sa kanyang kamag-anak para sa lupa.
 
 Ibig bang sabihin nito, dapat nating ibenta yung bahay natin, o kahit anong pagmamay-ari natin? Hindi naman. Ang lesson dito ay yung mindset ng sanlibutan. Ang mindset kasi ng sanlibutan, naghahangad ng iba pang materyal na mga bagay. Meron na silang tahanan, pero gusto pa ng iba. More. More. Meron na silang sapat na sasakyan, pero gusto pa ng more. Hindi naman na kailangan, pero bumibili pa rin. Iyon ang mindset ng sanlibutan.
+
+*Napansin n'yo ba sa social media? Puro masasaya at exciting na pangyayari sa buhay ng iba ang nakikita natin: bakasyon dito, bakasyon doon. Kapag lagi nating nakikita iyon, baka maramdaman natin na kailangan din nating mag-enjoy at magbakasyon nang mas madalas, kahit maapektuhan na ang espirituwal na mga gawain natin.*
 
 Ngayon, ang lesson sa atin, nandito sa Mateo 6:31 hanggang 33. Maganda basahin natin. Mateo 6, 31 hanggang 33.
 
@@ -142,6 +148,8 @@ At dito, nag-set din ng example si Jesus. Hindi niya hinayaang masilo siya ng mg
 
 Ano'ng naging desisyon ni Jesus? Sabi niya: "Nasusulat, 'Si Jehova na iyong Diyos ang dapat mong sambahin, at siya lang ang dapat mong paglingkuran.'" Oo, alam niya, kay Jehova lang siya dapat maglingkod, o yumukod. At yung mga kaharian na inalok sa kanya ni Satanas, yung mga shiny things na ito, alam ni Jesus, panandalian lang din yun. Hindi ito nagtatagal. At tinanggihan niya.
 
+*Ngayon, saan madalas pumapasok ang pagnanasa ng mata? Sa phone natin. Kaya tanungin natin ang sarili: "Gaano karaming oras ang nauubos ko kaka-scroll nang wala namang dahilan? Anong klaseng content ang tinitingnan ko? At kapag may nakita akong kuwestiyonable, gaano katagal bago ko alisin ang tingin ko?"*
+
 ### Pagyayabang ng mga pag-aari
 
 So yun yung unang dalawa: pagnanasa ng laman at pagnanasa ng mata. At may ikatlo: yung pagyayabang ng mga pag-aari. Anong lesson natin sa kanya? Tumanggi siyang magpasikat, o magyabang.
@@ -172,6 +180,8 @@ Buti na lang, merong pampatibay sa atin ang Panginoong Jesus. Sabi doon sa Juan 
     "Sinabi ko sa inyo ang mga ito para magkaroon kayo ng kapayapaan sa pamamagitan ko. Daranas kayo ng kapighatian sa sanlibutan, pero lakasan ninyo ang inyong loob! Dinaig ko ang sanlibutan."
 
 Sabi doon sa dulo ng teksto: "Dinaig ko ang sanlibutan." Natalo niya, ika nga. Kung nagawa ni Jesus, pinasisigla niya tayo na magagawa din natin ito.
+
+*At hindi tayo nag-iisa. Di-hamak na mas makapangyarihan si Jehova kaysa kay Satanas at sa mundong ito. At bibigyan niya tayo ng banal na espiritu, ang pinakamalakas na puwersa sa buong uniberso, para tulungan tayo.*
 
 Ngayon, ano ba yung mga praktikal na paraan para madaig natin ang sanlibutan, may kinalaman doon kapag napopoot na sila?
 

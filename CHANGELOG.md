@@ -4,6 +4,15 @@ All notable changes to this project will be documented in this file.
 
 ---
 
+## [4.70.5] - 2026-12-04
+
+### Blg. 11 v1: Watchtower w26.09 additions in italics
+
+**Added:**
+- `docs/talks/30min/11-hindi-bahagi-ng-sanlibutan/index.md`: five italic paragraphs from this week's Watchtower "Huwag Magpaimpluwensiya sa 'Espiritu ng Sanlibutan'", placed where they fit and kept visibly separate from the model speaker's wording (nothing removed): air with pollution, Efe 2:2 (¶5) and the world's view of right and wrong (¶9) in Section 1; social media "bakasyon" posts (¶12) under materyalismo; the scrolling self-check (¶13) under pagnanasa ng mata; Jehovah stronger than Satan and the holy spirit (¶17) after Ju 16:33. No new Bible readings. Adds ~210 words.
+
+---
+
 ## [4.70.4] - 2026-12-03
 
 ### Outline 11: indentation fixed
