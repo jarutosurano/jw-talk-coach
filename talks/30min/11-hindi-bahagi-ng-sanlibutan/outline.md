@@ -2,6 +2,7 @@
 
 **Date:** TBD (future public talk — no date yet)
 **Duration:** 30 minutes
+**Song:** Awit 122 "Magpakatatag!" (1 Corinto 15:58); koro: "Mundo’y ating layuan". Chosen Dec 4, 2026 after a 3-reviewer check; no song has Juan 17:16 as its theme. Backups: 126, 61. Check the Watchtower study songs on the talk's Sunday (126 is used Feb 28, 2027).
 **Audience:** Mixed (kapatid at bisita)
 
 ---

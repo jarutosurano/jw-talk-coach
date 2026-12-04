@@ -4,6 +4,13 @@ All notable changes to this project will be documented in this file.
 
 ---
 
+## [4.70.6] - 2026-12-04
+
+### Changed
+
+- Outline 11: song set to Awit 122 "Magpakatatag!" (chorus "Mundo’y ating layuan"), with 126 and 61 as backups, after
+  three reviewers checked the whole songbook: no song has Juan 17:16 as its theme text.
+
 ## [4.70.5] - 2026-12-04
 
 ### Blg. 11 v1: Watchtower w26.09 additions in italics
