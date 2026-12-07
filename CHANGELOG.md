@@ -4,6 +4,18 @@ All notable changes to this project will be documented in this file.
 
 ---
 
+## [4.70.7] - 2026-12-06
+
+### Added
+
+- Outline 11: a "Pending v1 edits (Dec 6, 2026)" note with six reviewed rewrites of Blg. 11 v1 Sections 1-2, to be
+  applied to `docs/` in one go later: the "ibang aspekto ng buhay" list, a plain line after the it-2 "sanlibutan"
+  definition (options A-C, Jayr to pick), the 1Ju 5:19 block rebuilt around Satan as "influencer" and Efe 2:2
+  "hangin" (replacing the two italic Watchtower notes), the bridge into Section 2, the politics part (Ju 6 facts
+  corrected: the crowd's quote is Ju 6:14 only, 5,000 men plus women and children) and the materialism part
+  (Mat 8:20 exact wording, "interes ng Kaharian"). New NWT crops for 1 Juan 5:19 and Galacia 5:19-21. Why: Jayr
+  reviewed the sections line by line and wants one batch update to the published script.
+
 ## [4.70.6] - 2026-12-04
 
 ### Changed

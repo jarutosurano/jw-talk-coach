@@ -264,3 +264,70 @@ No image — the S-34-TG Blg. 11 outline has no artwork.
 - Talks read only outline texts: 1Co 2:12, Kaw 4:23, Awit 119:37, 1Co 15:33, 1Ti 2:9, 10 are background, never extra readings.
 - **This Sunday (Dec 6) Watchtower, w26.09 "Huwag Magpaimpluwensiya sa “Espiritu ng Sanlibutan”"**, covers the same topic. Its answer script is `docs/watchtower/espiritu-ng-sanlibutan/`; reuse its ideas here once it has been studied.
 - Dec 3, Jayr: v1 back to the model speaker word for word, including his clinic intro ("winter is good but I have a bad accent"). Removed: winter intro, Efe 2:2 lines, the Ju 14:30 "lamig" callback, the layover. Kept: the tema line after Ju 17:16, exact NWT readings, mis-hearing fixes (lanchan → lechon; "Salad … choice na madali" → "mahirap"). ~3,440 words incl. readings (model ran 27:19).
+
+### Pending v1 edits (Dec 6, 2026, not applied yet: apply in one go)
+
+1. **"Ibang aspekto ng buhay" (section 1, after the clinic intro).** Name the aspects; skip politics, materialism and idols (they have their own points later) and relasyon/moralidad (heavy with bisita).
+    - Dati: "Apply natin ito sa entertainment, sa lifestyle, o sa ibang aspekto ng buhay."
+    - Ngayon: "Apply natin ito sa entertainment, sa lifestyle, sa paggamit natin ng pera, sa trabaho, pati na sa social media."
+2. **Simplify the it-2 definition (section 1, after "Ulitin natin").** Keep the full it-2 wording first, then a plain line. Sanlibutan = **tao** (organisadong lipunan sa labas ng kongregasyon, it-2), not just "sistema".
+    - Dati: "Ulitin natin: di-matuwid na lipunan ng tao na hiwalay sa Diyos."
+    - Ngayon (Jayr to pick; Claude suggests B): after "Ulitin natin: di-matuwid na lipunan ng tao na hiwalay sa Diyos." add one of:
+        - A: "Ibig sabihin, mga tao na namumuhay na parang hindi nila kailangan ang Diyos, pati na ang buong sistemang binuo nila. Kaya ang ino-offer ng sistemang iyan, kung ano ang madali, masaya at masarap, hindi kung ano ang tama sa paningin ng Diyos."
+        - B: "Ibig sabihin, mga tao, at ang sistemang binuo nila, na hindi na kinikilala ang Diyos. Kaya ang alok nila: kung ano ang madali, masaya at masarap. Hindi kung ano ang tama."
+        - C: "Ibig sabihin, mga tao na namumuhay na parang hindi nila kailangan ang Diyos, at ang sistemang binuo nila. Kaya gaya ng nakita natin paglabas ng clinic, ang ino-offer nito, kung ano ang madali, masaya at masarap, hindi kung ano ang mabuti para sa atin."
+3. **1Ju 5:19 → "Paano natin magagawa iyan?" (v1 lines 58-68).** Replace the whole block, including both italic Watchtower notes (lines 64, 66). Covers the 3 outline points by gist (Jayr: gist, not exact words): kontrolado ni Satanas (1Ju 5:19); espiritu ng sanlibutan → gayahin ang Diyablo (influencer + hangin, Efe 2:2 "hanging umiimpluwensiya"; Ju 8:44 sinungaling); maghimagsik (Gal 5:19-21, rebelde → kabaligtaran). Callback says "napag-aralan natin kamakailan sa ating pulong" (no publication name, CLAUDE.md). 1Ju 5:19 quote checked against NWT p. 1876.
+    - Ngayon:
+        > Bakit kaya ganoon ang ipinanalangin ni Jesus? Tingnan po natin ang 1 Juan 5:19. Sabi doon: "ang buong mundo ay nasa ilalim ng kapangyarihan ng isa na masama." Iyan ang mundong kinalalagyan natin ngayon: isang mundong kontrolado ni Satanas na Diyablo. At tayo mismo ang eyewitness.
+        >
+        > Gusto ba ng Diyos ng kamatayan? Ng pagdurusa? Ng pagkakasakit? Alam nating hindi. Kung hindi ang Diyos, sino ang nasa likod ng lahat ng ito? Si Satanas.
+        >
+        > At hindi lang kinokontrol ni Satanas ang mundo. Siya ang pinakamalaking influencer. Siya ang gumagawa ng trend, at siya rin ang nagpo-promote nito. Gaya ng napag-aralan natin kamakailan sa ating pulong, sa Efeso 2:2, inihalintulad ang impluwensiya niya sa hangin. Hindi mo nakikita, pero nalalanghap mo araw-araw: sa pinapanood natin, sa naririnig natin, sa mga kasama natin. Iyan ang espiritu ng sanlibutan.
+        >
+        > At ano ang pino-promote niya? Na gayahin siya. Sinungaling siya, kaya normal na lang ngayon ang magsinungaling. Rebelde siya kay Jehova, kaya ang trend ngayon: kung ano ang sinasabi ng Diyos, kabaligtaran ang ginagawa.
+        >
+        > Oo, nandito tayo sa mundong ito. Pero ayaw nating maging bahagi nito. Paano natin magagawa iyan?
+4. **Bridge into section 2 (v1 line 74).** Jayr's own wording, refined only; "pero" chosen.
+    - Dati: "Buti na lang, nag-set ng example ang ating Panginoong Jesu-Kristo. Kasi alam niya yung kalagayan ng mundo; na-experience niya din ito. At hindi siya kailanman naging bahagi nito. Talakayin natin yung naging example niya."
+    - Ngayon: "Buti na lang, nag-set ng example ang ating Panginoong Jesus. Kasi alam niya yung kalagayan ng mundo; na-experience niya rin ito, pero hindi siya kailanman naging bahagi nito. Kaya talakayin natin yung mga naging example niya."
+5. **Politics: Ju 6:15 context → school example (v1 lines 85-93).** Facts checked in NWT: Ju 6:9 "limang tinapay na sebada at dalawang maliliit na isda"; Mat 14:21 "mga 5,000 lalaki, bukod pa sa mga babae at mga bata"; Ju 6:14 the crowd said only "Ito talaga ang Propeta na darating sa mundo." The "gawing hari" plan is v15 (Jesus knew), never inside their quote; and it was force ("kunin siya"), not an "alok". Jayr keeps "Inday" (Claude flagged the bisita/partisan risk; Jayr's call).
+    - Ngayon:
+        > Kung babasahin natin yung konteksto po dito, mga kapatid, ano po?
+        >
+        > Ito po yung pagkatapos niyang pakainin ang napakaraming tao mula sa limang tinapay at dalawang isda. Imagine, limang libong lalaki ang napakain niya, hindi pa kasama ang mga babae at mga bata.
+        >
+        > Kaya namangha sila, at sa moment na yun, sabi nila: "Ito talaga ang Propeta na darating sa mundo." At ang gusto nila: gawin siyang hari.
+        >
+        > Pero anong ginawa ni Jesus? Umalis siya. Hindi siya nagdalawang-isip. Hindi siya nakisangkot sa politika.
+        >
+        > Ngayon, ano yung lesson para sa atin? Natutuhan natin dito na hindi tayo makikibahagi sa kahit anong klaseng politika. Na dapat tayong manatiling neutral.
+        >
+        > Alam natin, kilalang-kilala ang mga Saksi ni Jehova sa pagiging neutral pagdating sa eleksiyon. Hindi tayo bumoboto, at hindi rin tayo tumatakbo sa kahit anong political na posisyon.
+        >
+        > Pero saan kaya tayo puwedeng maging bahagi ng politika nang hindi natin namamalayan? Sa ating usapan. Sa ating pag-iisip. Baka minsan sa social media: like para kay ganito, heart para kay ganyan. O baka naman nakiki-react na rin tayo, o nakiki-share ng mga post tungkol dito. O kaya naman, habang kumakain o nagpapahinga tayo, nakikibalita tayo kay Inday.
+        >
+        > Hindi naman masama ang makibalita. Ang pinag-iingatan lang po natin: baka unti-unti nang napo-pollute ang ating puso at isip, at nauubos na ang panahon natin diyan.
+        >
+        > O baka naman sa school, para sa ating mga kabataan. Alam na alam natin, ang mga kabataang lumaki sa katotohanan, mga mahuhusay na estudyante at mababait pa. Kaya madalas, sila ang ine-elect na class president. So nahihirapan silang tumanggi. So ganoong klaseng mga bagay ang pinag-iingatan natin.
+6. **Materyalismo: "Ngayon, yun yung sa politika" → pioneers (v1 lines 97-115, incl. the Dec 4 italic social-media line).** Jayr's own pasted wording with fixes. Mat 8:20 checked in NWT p. 1495 ("ang Anak ng tao ay walang sariling bahay na matulugan"; no "lupa"). "Interes ng organisasyon" (the model speaker's words) → "interes ng Kaharian" (Mat 6:33; clearer for bisita). No 1Ti 6:8 (Jayr likes the flow without it). Jayr kept his "nagpakapagod sa trabaho … kamag-anak para sa lupa" line (Claude's softer option: "Hindi niya inubos ang lakas niya sa pagtatrabaho … na alam nating nangyayari sa maraming pamilya"). Optional, not chosen: a short Explain after the reading (Mat 6:32 "pinagkakaabalahan ng mga bansa" / "Alam ng inyong Ama sa langit…").
+    - Ngayon:
+        > Ngayon, yun yung sa politika. Paano naman naging example ang ating Panginoong Jesus pagdating sa materyal na mga bagay? Naghangad ba siya ng napakaraming pag-aari?
+        >
+        > Sabi sa Mateo 8:20, kahit siya, wala siyang sariling bahay na matulugan. Napakasimple ng buhay ng ating Panginoong Jesus. Ano yung example na ipinakita niya rito? Hindi siya nagpakapagod sa trabaho para lang makapag-ipon at magkaroon ng sarili niyang matitirahan, o makipag-away man lang sa kanyang kamag-anak para sa lupa. In short: **iniwasan ni Jesus ang materyalismo.**
+        >
+        > Tanong: ibig bang sabihin nito, dapat nating ibenta yung bahay natin, o kahit anong pagmamay-ari natin? Oh hindi naman. Ang lesson dito ay yung mindset ng sanlibutan. Ang mindset kasi ng sanlibutan, naghahangad ng iba pang materyal na mga bagay. Meron na silang tahanan, pero gusto pa ng iba. More. More. Meron na silang sapat na sasakyan, pero gusto pa ng more. Hindi naman na kailangan, pero bumibili pa rin. Iyon ang mindset ng sanlibutan.
+        >
+        > At napansin n'yo ba kung ano ang pino-promote sa social media? Puro masasaya, masasarap at exciting na buhay ng iba: kababakasyon lang sa Bahamas last month, ngayon nasa Europe na naman. Kapag lagi nating nakikita iyan, baka maramdaman natin na kailangan din nating magbakasyon nang mas madalas, kahit maapektuhan na ang espirituwal na mga gawain natin.
+        >
+        > Kaya ano ang lesson sa atin? Buksan po natin ang Mateo kabanata 6, bersikulo 31 hanggang 33. Pansinin kung ano ang dapat nating unahin.
+        >
+        > (`!!! quote "Mateo 6:31-33"`: exact NWT crop as in v1; no opening quote mark before "Kaya patuloy")
+        >
+        > Ito na yung lesson sa atin: maging kontento kung ano ang meron tayo ngayon. At ang payo mismo ng teksto: gawin nating priority ang Kaharian. Oo. Ang interes ng Kaharian. Kapag ganoon, si Jehova mismo ang magbibigay ng ating mga pangangailangan.
+        >
+        > At subok na subok na ito ng matatagal nang lingkod ni Jehova. Marami silang isinakripisyo. Halimbawa, nagbawas sila ng oras ng kanilang trabaho para makapaglaan ng mas maraming panahon sa paglabas sa ministeryo, at para sa mga kapatid. At dahil nagbawas sila ng oras, anong epekto nun sa kanilang suweldo? Siyempre, nabawasan din.
+        >
+        > Pero tingnan natin sandali ang mga pioneer sa ating kongregasyon, o ang mga elder, o kaya yung mga matatagal nang lingkod. Pumayat ba sila? Butas ba ang sapatos nila? Luma at sira ba ang damit nila? Hindi, ano? Medyo nagkakaroon pa nga ng laman. I mean, nagbu-blooming pa nga ang ilan! Bakit kaya? Dahil si Jehova ang naglalaan.
+- **Timing:** items 1-4 add roughly 30-40 s; item 5 saves roughly 30-40 s (~330 to ~250 words); item 6 saves roughly 30-45 s (~540 to ~430 words). Net a little shorter than v1 (~29-30 min); re-count when applying.
+- **NWT crops for the script:** 1 Juan 5:19 (p. 1876) "Alam natin na tayo ay nagmula sa Diyos, pero ang buong mundo ay nasa ilalim ng kapangyarihan ng isa na masama." / Galacia 5:19-21 (p. 1787) "Madaling makita ang mga gawa ng laman. Ang mga ito ay seksuwal na imoralidad, karumihan, paggawi nang may kapangahasan, idolatriya, espiritismo, alitan, pag-aaway, selos, pagsiklab ng galit, pagtatalo, pagkakabaha-bahagi, sekta, inggit, paglalasingan, walang-patumanggang pagsasaya, at mga bagay na tulad ng mga ito. ..." (background only; not read).
+- **Background (not a script line yet):** sanlibutan (it-2) = the society, the "kapaligiran"; "espiritu ng sanlibutan" (w26.09 ¶4) = "paraan ng pag-iisip at pagkilos ng mga taong hindi kaibigan ng Diyos", the "hangin" (Efe 2:2). it-2 links them: the spirit is "ang makasarili at makasalanang nagpapakilos na puwersa nito." Hindi bahagi ≠ lumayo sa tao (1Co 5:9-13): we avoid the way of life, not the people.
