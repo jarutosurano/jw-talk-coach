@@ -43,6 +43,7 @@ nav:
   - Home: index.md
   - Talks:
     - 10-Minute:
+      - Kung Bakit Hindi Tayo Natatakot Mangaral: talks/10min/1211-kung-bakit-hindi-tayo-natatakot-mangaral/index.md
       - Sumabay sa Makalangit na Karo ni Jehova: talks/10min/1204-sumabay-sa-makalangit-na-karo-ni-jehova/index.md
       - Huwag Huminto sa Paglilingkod kay Jehova Kapag May Problema: talks/10min/1127-huwag-huminto-sa-paglilingkod-kay-jehova/index.md
       - Ang Normal na Reaksiyon Kapag May Di-magandang Nangyari: talks/10min/1120-ang-normal-na-reaksiyon-kapag-may-di-magandang-nangyari/index.md
@@ -73,6 +74,8 @@ nav:
       - 'Makakamit Pa Kaya Natin ang Tunay na Katarungan?': talks/30min/33-makakamit-pa-kaya-natin-ang-tunay-na-katarungan/index.md
       - 'Security Training — Blg. 2: Pagharap sa mga Seryosong Banta sa Seguridad': talks/30min/s289-security-training-blg2/index.md
   - Watchtower:
+    - Dec 2026:
+      - Maging Mapagpasalamat—Bakit at Paano?: watchtower/maging-mapagpasalamat/index.md
     - Nov 2026:
       - 'Huwag Magpaimpluwensiya sa "Espiritu ng Sanlibutan"': watchtower/espiritu-ng-sanlibutan/index.md
       - Ipinapakita ng Kaayusan sa Pagkasaserdote ang Pag-ibig ni Jehova: watchtower/kaayusan-sa-pagkasaserdote/index.md
@@ -99,6 +102,7 @@ nav:
     - Guidelines: field-ministry/guidelines/index.md
   - Espirituwal na Hiyas:
     - Dec 2026:
+      - Ezekiel 3-4: espirituwal-na-hiyas/1211-ezekiel-3-4/index.md
       - Ezekiel 1-2: espirituwal-na-hiyas/1204-ezekiel-1-2/index.md
     - Nov 2026:
       - Panaghoy 3-5: espirituwal-na-hiyas/1127-panaghoy-3-5/index.md
@@ -122,6 +126,7 @@ nav:
       - Isaias 33-35: espirituwal-na-hiyas/0213-isaias-33-35/index.md
   - CBS:
     - Dec 2026:
+      - Dec 7-13: cbs/1211-wcg-kabanata-20/index.md
       - Nov 30-Dec 6: cbs/1204-wcg-kabanata-19/index.md
     - Nov 2026:
       - Nov 23-29: cbs/1127-wcg-kabanata-18/index.md

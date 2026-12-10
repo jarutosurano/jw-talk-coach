@@ -20,6 +20,7 @@ Full copyrighted JW publication PDFs are stored here for research/citation. This
 | w | Ang Bantayan (Pag-aaral) Hulyo 2026 — study articles Setyembre 7–Oktubre 4, 2026 | `w_TG_202607.pdf` |
 | w | Ang Bantayan (Pag-aaral) Agosto 2026 — study articles Oktubre 5–Nobyembre 1, 2026 (downloaded Oct 30 via jw.org pub-media API) | `w_TG_202608.pdf` |
 | w | Ang Bantayan (Pag-aaral) Setyembre 2026 — study articles Nobyembre 2–Disyembre 6, 2026 (downloaded Nov 6 via jw.org pub-media API) | `w_TG_202609.pdf` |
+| w | Ang Bantayan (Pag-aaral) Oktubre 2026 — study articles Disyembre 7, 2026–Enero 3, 2027 (downloaded Dec 10 via jw.org pub-media API) | `w_TG_202610.pdf` |
 | w | Ang Bantayan (Pag-aaral) Pebrero 2018 — p. 18-22 "Ano ang Ibig Sabihin ng Pagiging Taong Espirituwal?" (outline 11, pt14 Yunit 7 (B) ref; downloaded Dec 3 via pub-media API) | `w_TG_201802.pdf` |
 | w | Ang Bantayan (Pag-aaral) Agosto 2020 — Araling Artikulo 33 "Pagkabuhay-Muli—Patunay ng Pag-ibig, Karunungan, at Pagtitiis ng Diyos" (Blg. 184 research) | `w_TG_202008.pdf` |
 | wcg | Lakas-Loob na Lumakad Kasama ng Diyos (Walk Courageously With God) — **current CBS book**, 54 kabanata | `wcg-lakas-loob-na-lumakad-kasama-ng-diyos.pdf` |
@@ -118,6 +119,9 @@ phrase, then locate the page via its running header (e.g. `GENESIS 21:32-22:14`)
 | Ezekiel 1:1-20 / 1:21–2:8 / 2:9–3:18 | 1292 / 1293 / 1294 |
 | Hukom 10:1–11:1 / 11:2-19 / 11:20-36 / 11:37–12:11 / Genesis 28:20–29:16 / Deuteronomio 23:21–24:12 / Awit 14:6–16:10 | 425 / 426 / 427 / 428 / 84 / 347 / 866 |
 | Efeso 1:12–2:7 / Colosas 2:17–3:12 | 1790 / 1806 |
+| Ezekiel 3:19–4:8 / 4:9–5:7 / 1 Timoteo 4:11–5:12 | 1295 / 1296 / 1821 |
+| Hukom 12:12–17:10 (Huk 13-16: 429 / 430 / 431 / 432 / 433 / 434 / 435) / Awit 103:8-10 / Kawikaan 28:13 | 429-435 / 949 / 1038 |
+| Filipos 4:6, 7 / Santiago 1:17 / 2 Corinto 4:7 / Roma 12:1 / Colosas 3:15 | 1802 / 1853 / 1769 / 1735 / 1807 |
 
 **Always still strip footnote markers** — single lowercase letters trailing a word
 (`bisiga` → `bisig`, `kami.c` → `kami.`) — and drop any stray cross-reference digits that
@@ -169,5 +173,9 @@ text stays local. Only short cited excerpts go into committed research/outline f
 | w26.09 | "Huwag Magpaimpluwensiya sa 'Espiritu ng Sanlibutan'" (p. 26-31) | Watchtower Nov 30–Dec 6 |
 | w12.10.15 | "Anong Uri ng Espiritu ang Ipinakikita Mo?" (p. 12-16; wol 2012765) | Outline 11: pt14 Yunit 7 (B) ref, ¶4 "hangin" |
 | w13.01.15 | "Huwag Hayaan ang Anuman na Mailayo Ka kay Jehova" (decoded from JW Library) | Outline 11: pt14 Yunit 7 (B) ref, ¶11-15 libangan |
+| w22.11 / bt / w18.05 | "Tinutulungan Tayo ni Jehova na Magawa ang Ministeryo Natin" (wol 2022643) + bt kab. 17 "Siya ay 'Nangatuwiran sa Kanila Mula sa Kasulatan'" (wol 1102009060) + "Kung Bakit 'Patuloy Tayong Namumunga ng Marami'" (wol 2018403) | 10-min talk Dec 11 "Kung Bakit Hindi Tayo Natatakot Mangaral" |
+| w94 | "Si Jehova ay Makatuwiran!" (w94 8/1, ¶14-15 on p. 13; wol 1994562) | Hiyas Dec 11 Tanong 1 (Ezek 4:12-15) |
+| wcg20 | wcg Kabanata 20 (Samson) — Alamin + Tingnan Din references (w05 1/15 30-31, w04 10/15 15 ¶7-8, w05 3/15 28 ¶2, it "Samson" ¶10, ijwis artikulo 14, w23.09 2-7) | CBS Dec 7-13 |
+| w26.10 | "Maging Mapagpasalamat—Bakit at Paano?" (p. 6-11; wol 2026601) | Watchtower Dec 7-13 |
 
 **Note:** `lmd apendise A` (used for 5/10-min talk assignments) is the sample-presentation topic list in the lmd book — each numbered item is a one-line theme + cited scriptures (not a paragraph). E.g., `#18. Inihula ni Jesus ang mga pangyayaring nakikita natin ngayon.—Mat. 24:3, 7, 8, 14; Luc. 21:10, 11.`

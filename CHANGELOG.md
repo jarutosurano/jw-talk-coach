@@ -4,6 +4,30 @@ All notable changes to this project will be documented in this file.
 
 ---
 
+## [4.71.0] - 2026-12-10
+
+### Added
+
+- 10-min talk Dec 11 "Kung Bakit Hindi Tayo Natatakot Mangaral" (Ezekiel 3:8-11, 18, 19; 1 Timoteo 4:16; w22.11,
+  bt kab. 17, w18.05), with outline, summary and the workbook picture (~1,180 spoken words). Why: this week's
+  Kayamanan talk.
+- Espirituwal na Hiyas Dec 11, Ezekiel 3-4: Tanong 1 Ezek 4:12-15 (w94 8/1 "Si Jehova ay Makatuwiran!"), 10 gems,
+  3 handang sagot.
+- CBS Dec 7-13, wcg kabanata 20 (Samson).
+- Watchtower Dec 7-13 "Maging Mapagpasalamat—Bakit at Paano?" (w26.10 p. 6-11), under a new `Dec 2026` nav group.
+- `runbooks/reference-library.md`: w_TG_202610.pdf row, NWT pages (Ezekiel 3:19–4:8, 4:9–5:7, 1 Timoteo 4, Hukom
+  13-16, Awit 103, Kawikaan 28, Filipos 4, Santiago 1, 2 Corinto 4, Roma 12, Colosas 3), and this week's stored
+  articles.
+
+### Changed
+
+- All four deliverables went through two independent red-team reviewers (talk + Hiyas; CBS + Watchtower) with every
+  Bible quote re-checked against the NWT column crops. Fixes applied: the talk no longer uses the
+  "unang/pangalawang/pangatlong" framing of the last talks, and its mail-carrier and storm illustrations (already used
+  in the Dec 4 Hiyas) became a pharmacist and an emergency phone alert; Hiyas gem applications fitted to their verses
+  (4:3, 3:23, 4:5); CBS Larawan B re-described from the picture; Watchtower direct answers made general (no tayo).
+  No 5-minute part this week (Jayr: skip).
+
 ## [4.70.7] - 2026-12-06
 
 ### Added
