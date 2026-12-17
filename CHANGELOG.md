@@ -4,6 +4,31 @@ All notable changes to this project will be documented in this file.
 
 ---
 
+## [4.72.0] - 2026-12-17
+
+### Added
+
+- 10-min talk Dec 18 "Nalulungkot si Jehova sa mga Sumasamba sa Idolo" (Ezekiel 5:11, 6:9; 1 Corinto 10:14; w04 5/15
+  "Mapasasaya Mo ang Diyos", rr kab. 5), with outline, summary and the workbook picture (~1,125 spoken words). Hook: a
+  wedding ring ("Ikaw lang"), carried to the conclusion; ends on the opening song, Awit 49. Why: this week's
+  Kayamanan talk.
+- Espirituwal na Hiyas Dec 18, Ezekiel 5-6: Tanong 1 Ezek 5:1, 2 (rr kab. 6 ¶6), 10 gems, 3 handang sagot.
+- CBS Dec 14-20, wcg kabanata 21 (Samuel).
+- Watchtower Dec 14-20 "Pahalagahan ang Bahagi Mo sa mga Himala Ngayon" (w26.10 p. 12-17).
+- `runbooks/reference-library.md`: NWT pages (Ezekiel 5:8–7:6, 1 Corinto 3 and 10, Mikas 2, Juan 13, 1 Samuel 1-4,
+  16, 25, 1 Hari 2) and this week's stored articles.
+
+### Changed
+
+- All four deliverables went through three independent red-team reviewers (talk + Hiyas; CBS; Watchtower), each
+  re-checking every Bible quote against the NWT column crops (none failed). Fixes applied: the talk's unfaithful-spouse
+  image softened and cut back for a family audience, point 1 now ends on Jehovah's patience, and the title reveal and
+  "para po ito sa akin din" no longer repeat the last talks; Hiyas gem 6:11 now follows it-2 (clapping = grief), and
+  the 5:7, 6:4, 6:6, 6:7 applications no longer repeat the talk or Tanong 1; CBS Larawan C described as visible, the
+  patriotic-ceremony example (part #7's topic) swapped for a Samuel one, long answers trimmed, the Messiah line given a
+  source (Luc 1:32); Watchtower ¶5 direct answer corrected (governors and kings = defending the faith), Awit 133:1 and
+  exact references added, a guessed "tungkod" in the p. 16 photo re-described.
+
 ## [4.71.0] - 2026-12-10
 
 ### Added

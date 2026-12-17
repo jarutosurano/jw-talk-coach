@@ -122,6 +122,9 @@ phrase, then locate the page via its running header (e.g. `GENESIS 21:32-22:14`)
 | Ezekiel 3:19–4:8 / 4:9–5:7 / 1 Timoteo 4:11–5:12 | 1295 / 1296 / 1821 |
 | Hukom 12:12–17:10 (Huk 13-16: 429 / 430 / 431 / 432 / 433 / 434 / 435) / Awit 103:8-10 / Kawikaan 28:13 | 429-435 / 949 / 1038 |
 | Filipos 4:6, 7 / Santiago 1:17 / 2 Corinto 4:7 / Roma 12:1 / Colosas 3:15 | 1802 / 1853 / 1769 / 1735 / 1807 |
+| Ezekiel 5:8–6:4 / 6:5–7:6 (talababa 6:4, 6:9 sa 1298) / 1 Corinto 9:26–10:18 | 1297 / 1298 / 1754 |
+| 1 Corinto 3:9 / Mikas 2:12 / Juan 13:35 | 1746 / 1437 / 1652 |
+| 1 Samuel 1:1–4:21 (1:1-11 / 1:12–2:1 / 2:2-13 / 2:14-28 / 2:29–3:8 / 3:9–4:4 / 4:5-21) / 1 Samuel 16:4-19 / 24:16–25:13 / 1 Hari 2:14-30 | 451-457 / 475 / 490 / 548 |
 
 **Always still strip footnote markers** — single lowercase letters trailing a word
 (`bisiga` → `bisig`, `kami.c` → `kami.`) — and drop any stray cross-reference digits that
@@ -177,5 +180,9 @@ text stays local. Only short cited excerpts go into committed research/outline f
 | w94 | "Si Jehova ay Makatuwiran!" (w94 8/1, ¶14-15 on p. 13; wol 1994562) | Hiyas Dec 11 Tanong 1 (Ezek 4:12-15) |
 | wcg20 | wcg Kabanata 20 (Samson) — Alamin + Tingnan Din references (w05 1/15 30-31, w04 10/15 15 ¶7-8, w05 3/15 28 ¶2, it "Samson" ¶10, ijwis artikulo 14, w23.09 2-7) | CBS Dec 7-13 |
 | w26.10 | "Maging Mapagpasalamat—Bakit at Paano?" (p. 6-11; wol 2026601) | Watchtower Dec 7-13 |
+| w04 / rr | w04 5/15 p. 4-7 "Mapasasaya Mo ang Diyos" + rr kab. 5 "“Tingnan Mo ang Masama at Kasuklam-suklam na mga Bagay na Ginagawa Nila”" (¶9 sa p. 54) | 10-min talk Dec 18 "Nalulungkot si Jehova sa mga Sumasamba sa Idolo" |
+| rr | rr kab. 6 "“Dumating Na ang Kawakasan Mo”" (¶6 sa p. 63) | Hiyas Dec 18 Tanong 1 (Ezek 5:1, 2) |
+| wcg21 | wcg Kabanata 21 (Samuel) — Alamin + Tingnan Din references (w92 11/1 8-9, ia kab. 7 p. 61-62 ¶9-13 + full chapter wol 1102013253, w02 12/15 8 ¶5-6, it "Eli, I" ¶5-7, ijwis artikulo 15) | CBS Dec 14-20 |
+| w26.10 | "Pahalagahan ang Bahagi Mo sa mga Himala Ngayon" (p. 12-17; wol 2026602) | Watchtower Dec 14-20 |
 
 **Note:** `lmd apendise A` (used for 5/10-min talk assignments) is the sample-presentation topic list in the lmd book — each numbered item is a one-line theme + cited scriptures (not a paragraph). E.g., `#18. Inihula ni Jesus ang mga pangyayaring nakikita natin ngayon.—Mat. 24:3, 7, 8, 14; Luc. 21:10, 11.`
