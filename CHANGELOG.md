@@ -4,6 +4,21 @@ All notable changes to this project will be documented in this file.
 
 ---
 
+## [4.73.0] - 2026-12-19
+
+### Changed
+
+- Outline 11 "Hindi Bahagi ng Sanlibutan" v2 page replaced with Jayr's own line-by-line script from the Dec 13-19
+  sessions (klinik/lechon intro, politika, materyalismo, the three pagnanasa with "Nasusulat", pride, pagkapoot,
+  pananampalataya) plus a new Section 4 with a baha analogy after 1 Juan 2:17 and an ending that answers the intro's
+  "do we have a choice?". ~3,335 spoken words, about 28 minutes. Why: Jayr reviewed and rewrote each part this week
+  and wants the site to hold the current version.
+- Applied to meet the script rules: "Buksan po natin…" before every reading, all four section headings spoken, every
+  outline line word for word, Mateo 8:20 in exact NWT (no "lupa"), 1 Juan 2:15 attributed to apostol Juan,
+  "pagnanasa ng mga mata". New NWT checks: Juan 13:14, 15; 15:12, 13; 16:11; Mateo 5:44; 2 Corinto 4:18.
+- `talks/30min/11-hindi-bahagi-ng-sanlibutan/outline.md`: note of every change, the Dec 19 NWT checks, and the
+  suggestions Jayr has not chosen yet.
+
 ## [4.72.0] - 2026-12-17
 
 ### Added
