@@ -16,6 +16,8 @@ All notable changes to this project will be documented in this file.
 - Applied to meet the script rules: "Buksan po natin…" before every reading, all four section headings spoken, every
   outline line word for word, Mateo 8:20 in exact NWT (no "lupa"), 1 Juan 2:15 attributed to apostol Juan,
   "pagnanasa ng mga mata". New NWT checks: Juan 13:14, 15; 15:12, 13; 16:11; Mateo 5:44; 2 Corinto 4:18.
+- Section 4 of that v2 page uses key outline words instead of the three long outline sentences (Jayr's choice, this
+  section only): shorter and easier to say.
 - `talks/30min/11-hindi-bahagi-ng-sanlibutan/outline.md`: note of every change, the Dec 19 NWT checks, and the
   suggestions Jayr has not chosen yet.
 

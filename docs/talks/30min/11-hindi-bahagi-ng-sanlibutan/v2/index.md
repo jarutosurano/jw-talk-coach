@@ -12,7 +12,7 @@ title: '"Hindi Bahagi ng Sanlibutan"—Bilang Pagtulad kay Kristo (v2)'
     Talakayin ang halimbawa ni Kristo. Tulungan ang mga tagapakinig na maunawaan ang praktikal na mga paraan kung paano magiging hindi bahagi ng sanlibutan, gamit ang lokal na mga halimbawa hangga't maaari.
 
 !!! note "Delivery Reminders"
-    Normal na pagsasalita — hindi pagkukuwento at hindi padrama. Natural ang emosyon, hindi pilit (**Aralin 12**). Bawat teksto: sabihin muna kung ano ang hahanapin, saka basahin, saka itampok ang susing salita (**Aralin 4, 6**). **Oras:** mga 3,335 salita (kasama ang 9 na binabasang teksto) — mga 28:09 sa pace mo, at dagdag pa ang paghihintay habang binubuksan ang mga teksto. Timingin ang run-through.
+    Normal na pagsasalita — hindi pagkukuwento at hindi padrama. Natural ang emosyon, hindi pilit (**Aralin 12**). Bawat teksto: sabihin muna kung ano ang hahanapin, saka basahin, saka itampok ang susing salita (**Aralin 4, 6**). **Oras:** mga 3,321 salita (kasama ang 9 na binabasang teksto) — mga 28:02 sa pace mo, at dagdag pa ang paghihintay habang binubuksan ang mga teksto. Timingin ang run-through.
 
 ---
 
@@ -236,9 +236,9 @@ Ngayon, mga kapatid at mga kaibigan, lahat ng napag-usapan natin ay tulong para 
 
 Pero hanggang kailan natin ito gagawin? May magandang balita: <mark class="green">**malapit nang magwakas ang napakasamang sanlibutang ito!**</mark>
 
-Sabi ni Jesus sa Juan 16:11, "ang tagapamahala ng mundong ito ay hinatulan na." Si Satanas iyon. **==Kaunting panahon na lang, hindi na maililigaw ng tagapamahala ng sanlibutang ito ang mga tao.==**
+Sabi ni Jesus sa Juan 16:11, "ang tagapamahala ng mundong ito ay hinatulan na." Si Satanas iyon. **==Kaunting panahon na lang==**, hindi na niya **==maililigaw ang mga tao.==**
 
-At hindi lang siya. **==Mawawala na magpakailanman ang kaniyang sanlibutan at ang pagnanasa nito!==** Pero may matitira. Sino kaya? Buksan po natin ang 1 Juan kabanata 2, bersikulo 17. Pansinin kung sino ang mananatili.
+At hindi lang siya. **==Mawawala na magpakailanman==** ang sanlibutan niya! Pero may matitira. Sino kaya? Buksan po natin ang 1 Juan kabanata 2, bersikulo 17. Pansinin kung sino ang mananatili.
 
 *[Basahin ang 1 Juan 2:17]*
 
@@ -251,7 +251,7 @@ Parang baha. Kapag malakas ang agos, maraming natatangay. Pero ang kumapit nang 
 
 Kaya ito ang payo sa atin: **==maging determinado na laging gawin ang kalooban ng Diyos.==** Ngayon pa lang. Sa pinapanood natin, sa pinipili nating mga kaibigan, sa paggamit natin ng panahon at pera.
 
-Hindi ito madali. Marami na tayong naisakripisyo, at may isasakripisyo pa. Pero **==ang pakikipagpunyaging manatiling "hindi bahagi ng sanlibutan" ay mapapawi na sa alaala habang natutupad ang ipinangakong mga pagpapala.==** Ibig sabihin, darating ang araw na hindi na natin maaalala ang hirap. Gaya ng sinabi sa 2 Corinto 4:18: "Dahil ang mga bagay na nakikita ay pansamantala, pero ang mga bagay na di-nakikita ay walang hanggan."
+Hindi ito madali. Marami na tayong naisakripisyo, at may isasakripisyo pa. Pero ang hirap natin ngayon, **==mapapawi sa alaala==** kapag natupad na ang mga pagpapala. Darating ang araw na hindi na natin ito maaalala. Gaya ng sinabi sa 2 Corinto 4:18: "Dahil ang mga bagay na nakikita ay pansamantala, pero ang mga bagay na di-nakikita ay walang hanggan."
 
 Kanina, sa simula, tinanong natin: do we have a choice? Oo, meron. Bilang pagtulad kay Jesu-Kristo, pinipili nating maging "**hindi bahagi ng sanlibutan**." Lilipas ang sanlibutan. Pero ang kumakapit kay Jehova, mananatili magpakailanman.
 
