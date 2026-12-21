@@ -4,6 +4,15 @@ All notable changes to this project will be documented in this file.
 
 ---
 
+## [4.74.0] - 2026-12-20
+
+### Changed
+
+- Outline 11 v2: Section 3 trimmed (~8:10 to ~7:10) with key outline words instead of whole outline sentences,
+  Juan 15:12 quoted instead of reading 15:12, 13, and a self-question on loving enemies; Section 4 reworked: a fuller
+  baha analogy after 1 Juan 2:17 and 2 Corinto 4:18 as the ending (what we see vs what we don't), closing on the tema.
+  Why: Jayr's line review on Dec 20, to fit the time and end with a lasting impression.
+
 ## [4.73.0] - 2026-12-19
 
 ### Changed

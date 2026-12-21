@@ -12,7 +12,7 @@ title: '"Hindi Bahagi ng Sanlibutan"—Bilang Pagtulad kay Kristo (v2)'
     Talakayin ang halimbawa ni Kristo. Tulungan ang mga tagapakinig na maunawaan ang praktikal na mga paraan kung paano magiging hindi bahagi ng sanlibutan, gamit ang lokal na mga halimbawa hangga't maaari.
 
 !!! note "Delivery Reminders"
-    Normal na pagsasalita — hindi pagkukuwento at hindi padrama. Natural ang emosyon, hindi pilit (**Aralin 12**). Bawat teksto: sabihin muna kung ano ang hahanapin, saka basahin, saka itampok ang susing salita (**Aralin 4, 6**). **Oras:** mga 3,321 salita (kasama ang 9 na binabasang teksto) — mga 28:02 sa pace mo, at dagdag pa ang paghihintay habang binubuksan ang mga teksto. Timingin ang run-through.
+    Normal na pagsasalita — hindi pagkukuwento at hindi padrama. Natural ang emosyon, hindi pilit (**Aralin 12**). Bawat teksto: sabihin muna kung ano ang hahanapin, saka basahin, saka itampok ang susing salita (**Aralin 4, 6**). **Oras:** mga 3,303 salita (kasama ang 8 na binabasang teksto) — mga 27:52 sa pace mo, at dagdag pa ang paghihintay habang binubuksan ang mga teksto. Timingin ang run-through.
 
 ---
 
@@ -156,30 +156,28 @@ Kaya, anong lesson? Magkakaroon kaya tayo ng mahusay na pangangatuwiran kung wal
 
 ---
 
-## 3 — Daigin ang Sanlibutan, Gaya ni Jesus [8 minuto]
+## 3 — Daigin ang Sanlibutan, Gaya ni Jesus [7 minuto]
 
-Okay, natalakay natin yung ganoong mga klaseng bagay, ang mga examples ng Panginoong Jesus. Ngayon, baka yung ilan sa atin, nagagawa naman na ito; napagtatagumpayan natin na hindi maging part ng sistema, o ng sanlibutan. Pero merong reminder sa atin kung gusto nating <mark class="green">**daigin ang sanlibutan, gaya ni Jesus.**</mark>
+Okay, natalakay natin yung ganoong mga klaseng bagay, ang mga examples ng Panginoong Jesus. Ngayon, baka yung ilan sa atin, nagagawa naman na ito; napagtatagumpayan natin na hindi maging part ng sistema, o ng sanlibutan. Pero kung gusto nating <mark class="green">**daigin ang sanlibutan, gaya ni Jesus**</mark>, may reminder sa atin. Base sa Juan 15:18, 19, **==kapopootan==** tayo ng sanlibutan. Magagalit sa atin ang mga tao kapag tumatanggi tayong sumama sa kanila. At habang papalapit ang wakas, hindi ito mawawala.
 
-Base sa Juan 15:18, 19, **==ang mga "hindi bahagi ng sanlibutan" ay kapopootan nito.==** Ibig sabihin, magagalit sa atin ang mga tao kapag tumatanggi tayong sumama sa kanila, o tumatanggi tayong gawin ang ginagawa nila. At habang papalapit ang wakas, hindi ito mawawala.
-
-Pero buti na lang, merong pampatibay sa atin ang Panginoong Jesus. **==Tinitiyak sa atin ni Jesus na posibleng madaig ang sanlibutan.==** Buksan po natin ang Juan kabanata 16, bersikulo 33. Pansinin kung ano ang sinabi ni Jesus na ginawa niya.
+Pero buti na lang, may pampatibay si Jesus. Buksan po natin ang Juan kabanata 16, bersikulo 33. Pansinin kung bakit **==posibleng madaig==** natin ang sanlibutan.
 
 *[Basahin ang Juan 16:33]*
 
 !!! quote "Juan 16:33"
     "Sinabi ko sa inyo ang mga ito para magkaroon kayo ng kapayapaan sa pamamagitan ko. Daranas kayo ng kapighatian sa sanlibutan, pero lakasan ninyo ang inyong loob! Dinaig ko ang sanlibutan."
 
-Napansin n'yo po ba sa dulo, anong sabi ni Jesus? "**Dinaig ko ang sanlibutan.**" Natalo niya, ika nga. Paano? Base po sa referensya natin, hindi nagawa ng kasamaan sa mundo na maghinanakit o gumanti si Jesus. Hindi niya hinayaang hubugin siya ng sanlibutan.
+Napansin n'yo po ba sa dulo, anong sabi ni Jesus? "**Dinaig ko ang sanlibutan.**" Natalo niya, ika nga. Paano? Kahit inapi at sinaktan siya, hindi siya nagtanim ng galit, at hindi siya gumanti. Hindi niya hinayaang baguhin siya ng sanlibutan.
 
-Kung nagawa ni Jesus, pinasisigla niya tayo na magagawa rin natin ito. At hindi tayo nag-iisa. Di-hamak na mas makapangyarihan si Jehova kaysa kay Satanas at sa mundong ito. At bibigyan niya tayo ng banal na espiritu, ang pinakamalakas na puwersa sa buong uniberso, para tulungan tayo.
+Kung nagawa ni Jesus, pinasisigla niya tayo na magagawa rin natin ito. At hindi tayo nag-iisa. Tutulungan tayo ni Jehova sa pamamagitan ng banal na espiritu niya.
 
-Kaya paano natin madadaig ang sanlibutan? Tingnan po natin ang tatlong bagay: ang pride at ang pagkapoot, na dapat nating daigin, at ang pananampalataya, na kailangan natin para magawa iyon.
+Paano natin madadaig ang sanlibutan? Tatlong bagay: daigin ang pride, daigin ang pagkapoot, at magkaroon ng pananampalataya.
 
 ### Pride
 
 Una, ang pride. Ano ba ang ugali na nasa likod ng "ako muna"? "Ako ang magaling. Unahin n'yo ako. Di n'yo ba alam, anak pala ako ng CEO! Paglingkuran n'yo ako." Ano ang ugaling iyon? Yun ang pride. Kawalan ng kapakumbabaan. At kitang-kita natin iyan sa sanlibutan.
 
-Pero **==dinaraig ng mga tagasunod ni Jesus ang pagmamapuri o pride.==** Paano? **==Tinuruan ni Jesus ang mga tagasunod niya na maging mapagpakumbaba at handang maglingkod sa iba.==** Buksan po natin ang Juan kabanata 13, bersikulo 14 at 15. Pansinin kung ano ang gusto ni Jesus na gawin din natin.
+Pero **==dinaraig==** natin ang **==pride==**. Paano? Itinuro ni Jesus: maging **==mapagpakumbaba==** at **==handang maglingkod sa iba.==** Buksan po natin ang Juan kabanata 13, bersikulo 14 at 15. Pansinin kung ano ang gusto ni Jesus na gawin din natin.
 
 *[Basahin ang Juan 13:14, 15]*
 
@@ -202,16 +200,9 @@ Ikalawa, ang poot, o hatred. Ang gusto ng sanlibutan: kung saan sila galit, doon
 
 **==Ang takot, kawalang-alam, at diskriminasyon ay dahilan ng pagkakabaha-bahagi sa daigdig.==** At kitang-kita natin iyan sa balita.
 
-**==Sa kabaligtaran, pinagkakaisa ng mapagsakripisyong pag-ibig ang tunay na mga tagasunod ni Jesus.==** Buksan po natin ang Juan kabanata 15, bersikulo 12 at 13. Pansinin kung gaano kalalim ang pag-ibig na ito.
+Pero ganoon ba tayo? Hindi. **==Pinagkakaisa==** tayo **==ng mapagsakripisyong pag-ibig.==** Sabi ni Jesus sa Juan 15:12: "Ibigin ninyo ang isa't isa kung paanong inibig ko kayo." At paano niya tayo inibig? Ibinigay niya ang buhay niya. Kaya iba-iba man ang lahi at kultura natin, ramdam mo agad ang brotherhood.
 
-*[Basahin ang Juan 15:12, 13]*
-
-!!! quote "Juan 15:12, 13"
-    "Ito ang utos ko: Ibigin ninyo ang isa't isa kung paanong inibig ko kayo. Walang pag-ibig na hihigit pa kaysa sa pag-ibig ng isa na nagbibigay ng sarili niyang buhay para sa mga kaibigan niya."
-
-Ibinigay ni Jesus ang buhay niya para sa atin. Iyan ang pag-ibig na nagbubuklod sa atin. Kaya sa convention, iba-iba man ang bansa, lahi o kultura, ramdam mo agad ang brotherhood.
-
-At hindi lang mga kapatid. **==Itinuro ni Jesus na dapat ibigin ng mga Kristiyano maging ang kanilang mga kaaway.==** Sabi niya sa Mateo 5:44: "Patuloy na mahalin ang inyong mga kaaway at ipanalangin ang mga umuusig sa inyo." Hindi lang "huwag silang kapootan." Ibigin pa sila, at ipanalangin.
+At hindi lang mga kapatid. Itinuro pa ni Jesus: **==ibigin ang kaaway==**, at ipanalangin pa sila. Kaya tanungin natin ang sarili: Sino ang mahirap para sa akin na mahalin? Baka siya ang kailangan kong ipanalangin.
 
 ### Pananampalataya
 
@@ -230,15 +221,15 @@ At **==ang pananampalatayang iyon ay tutulong sa atin na manatiling matatag sa a
 
 ---
 
-## 4 — Malapit Nang Magwakas ang Napakasamang Sanlibutang Ito! [3 minuto]
+## 4 — Malapit Nang Magwakas ang Napakasamang Sanlibutang Ito! [4 minuto]
 
-Ngayon, mga kapatid at mga kaibigan, lahat ng napag-usapan natin ay tulong para hindi tayo maanod, hindi natin magaya, at hindi tayo maging part ng sanlibutang ito.
+Ngayon, mga kapatid at mga kaibigan, lahat ng napag-usapan natin ay tulong para hindi tayo maanod, hindi natin gayahin ang sanlibutan, at hindi tayo maging part nito.
 
 Pero hanggang kailan natin ito gagawin? May magandang balita: <mark class="green">**malapit nang magwakas ang napakasamang sanlibutang ito!**</mark>
 
-Sabi ni Jesus sa Juan 16:11, "ang tagapamahala ng mundong ito ay hinatulan na." Si Satanas iyon. **==Kaunting panahon na lang==**, hindi na niya **==maililigaw ang mga tao.==**
+Sabi ni Jesus sa Juan 16:11, "ang tagapamahala ng mundong ito ay hinatulan na." Si Satanas iyon. **==Kaunting panahon na lang==**, hindi na niya **==maililigaw ang mga tao.==** At ang sistemang ginawa niya, **==mawawala na magpakailanman.==**
 
-At hindi lang siya. **==Mawawala na magpakailanman==** ang sanlibutan niya! Pero may matitira. Sino kaya? Buksan po natin ang 1 Juan kabanata 2, bersikulo 17. Pansinin kung sino ang mananatili.
+Pero may matitira. Sino kaya? Buksan po natin ang 1 Juan kabanata 2, bersikulo 17. Pansinin kung sino ang mananatili.
 
 *[Basahin ang 1 Juan 2:17]*
 
@@ -247,13 +238,31 @@ At hindi lang siya. **==Mawawala na magpakailanman==** ang sanlibutan niya! Pero
 
 Sino ang mananatili? Ang **gumagawa ng kalooban ng Diyos**.
 
-Parang baha. Kapag malakas ang agos, maraming natatangay. Pero ang kumapit nang mahigpit sa matibay na haligi, hindi natangay. At pagkalipas ng ilang araw, ano ang nangyari sa baha? Humupa. Nawala. Ganiyan ang sanlibutan. Malakas ang agos nito ngayon, pero lilipas ito. At ang mga kumakapit kay Jehova, mananatili magpakailanman.
+Parang ganito po siya. Ang sistemang ito ay parang baha.
+
+Marami po sa atin, nakaranas na ng baha. Kapag may malakas na bagyo, tumataas ang tubig, at lumalakas ang agos. Maraming natatangay: mga sasakyan, mga bahay.
+
+Kaya ano ang ginagawa ng tao? Kumakapit sila sa matitibay na bagay, sa poste o sa puno, at hindi bumibitaw.
+
+Pagkalipas ng ilang araw, humuhupa ang baha. Pero yung mga kumapit, nandoon pa rin.
+
+Ganoon din tayo. Malakas ang agos ng sanlibutan ngayon, pero lumilipas ito, at mabilis. At kung patuloy tayong kakapit kay Jehova at gagawin ang kalooban niya, mananatili tayo magpakailanman.
 
 Kaya ito ang payo sa atin: **==maging determinado na laging gawin ang kalooban ng Diyos.==** Ngayon pa lang. Sa pinapanood natin, sa pinipili nating mga kaibigan, sa paggamit natin ng panahon at pera.
 
-Hindi ito madali. Marami na tayong naisakripisyo, at may isasakripisyo pa. Pero ang hirap natin ngayon, **==mapapawi sa alaala==** kapag natupad na ang mga pagpapala. Darating ang araw na hindi na natin ito maaalala. Gaya ng sinabi sa 2 Corinto 4:18: "Dahil ang mga bagay na nakikita ay pansamantala, pero ang mga bagay na di-nakikita ay walang hanggan."
+Hindi ito madali. Marami na tayong naisakripisyo, at may isasakripisyo pa. Pero ang hirap natin ngayon, **==mapapawi sa alaala==** kapag natupad na ang mga pagpapala. Darating ang araw na hindi na natin ito maaalala.
 
-Kanina, sa simula, tinanong natin: do we have a choice? Oo, meron. Bilang pagtulad kay Jesu-Kristo, pinipili nating maging "**hindi bahagi ng sanlibutan**." Lilipas ang sanlibutan. Pero ang kumakapit kay Jehova, mananatili magpakailanman.
+At pansinin natin ang huling teksto natin, ang 2 Corinto 4:18. Sabi doon, "pinananatili nating nakapokus ang ating mga mata, hindi sa mga bagay na nakikita, kundi sa mga bagay na di-nakikita. **Dahil ang mga bagay na nakikita ay pansamantala, pero ang mga bagay na di-nakikita ay walang hanggan.**"
+
+**{pause}**
+
+Ano ang mga bagay na nakikita? Lahat ng pinag-usapan natin kanina: ang lechon paglabas ng klinik. Ang mga shiny things. Ang mga trend sa phone natin. Pati ang lahat ng kaharian na ipinakita kay Jesus. Nakikita natin sila. Pero pansamantala lang.
+
+Ano naman ang di-nakikita? Si Jehova. Ang Kaharian niya. Ang buhay na walang hanggan. Hindi pa natin nakikita, pero totoo, at hindi lilipas.
+
+**{pause}**
+
+Kaya patuloy tayong tumingin sa hindi lilipas, at bilang pagtulad kay Jesu-Kristo, manatiling **"hindi bahagi ng sanlibutan."**
 
 ---
 
@@ -264,5 +273,5 @@ Kanina, sa simula, tinanong natin: do we have a choice? Oo, meron. Bilang pagtul
 | Intro | Klinik sa Pilipinas: bawal ang matataba, pero lechon at crispy pata ang nasa labas. Bakit mas promoted ang makakasama? "Deserve mo yan," "You only live once," "Ako muna." Do we have a choice? | — |
 | 1 — "Hindi bahagi ng sanlibutan"—bakit? | Sanlibutan = di-matuwid na lipunan ng tao na hiwalay sa Diyos. Kontrolado ni Satanas, ang pinakamalaking influencer; tinutularan ang ugali ng Diyablo; naghihimagsik sa mga pamantayan ni Jehova | Ju 17:16 [Basahin]; 1Ju 5:19 |
 | 2 — Ipinakita ni Jesus kung paano | Politika (umalis nang gagawing hari; neutral; social media; class president). Materyalismo (walang sariling bahay; "more, more"; bakasyon sa social media; unahin ang Kaharian, maging kontento). Impluwensiya (huwag ma-attach; laman: Eva vs Jesus; mga mata: lahat ng kaharian, ang phone; pagyayabang: tuktok ng templo; "Nasusulat") | Ju 6:15 [Basahin]; Mat 8:20; Mat 6:31-33 [Basahin]; 1Ju 2:15, 16 [Basahin]; Luc 4 |
-| 3 — Daigin ang sanlibutan | Kapopootan tayo, pero "Dinaig ko ang sanlibutan" (hindi gumanti, hindi nagpahubog); banal na espiritu. Pride (anak ng CEO; paghuhugas ng paa; Pablo; sports at concert). Pagkapoot (brotherhood sa convention; mahalin ang kaaway). Pananampalataya (namamahala na si Kristo; hindi bibitaw) | Ju 15:18, 19; Ju 16:33 [Basahin]; Ju 13:14, 15 [Basahin]; Ju 15:12, 13 [Basahin]; Mat 5:44; 1Ju 5:3, 4 [Basahin] |
-| 4 — Malapit nang magwakas | Hinatulan na ang tagapamahala; ang gumagawa ng kalooban ng Diyos ang mananatili (baha: humupa, pero ang kumapit ay hindi natangay); maging determinado; mapapawi sa alaala ang hirap. Balik sa intro: do we have a choice? Oo | Ju 16:11; 1Ju 2:17 [Basahin]; 2Co 4:18 |
+| 3 — Daigin ang sanlibutan | Kapopootan tayo, pero "Dinaig ko ang sanlibutan" (hindi gumanti, hindi nagpahubog); banal na espiritu. Pride (anak ng CEO; paghuhugas ng paa; Pablo; sports at concert). Pagkapoot (brotherhood; ibigin ang kaaway at ipanalangin). Pananampalataya (namamahala na si Kristo; hindi bibitaw) | Ju 15:18, 19; Ju 16:33 [Basahin]; Ju 13:14, 15 [Basahin]; Ju 15:12; Mat 5:44; 1Ju 5:3, 4 [Basahin] |
+| 4 — Malapit nang magwakas | Hinatulan na ang tagapamahala; ang gumagawa ng kalooban ng Diyos ang mananatili (baha: humuhupa, pero ang kumapit ay nandoon pa rin); maging determinado; mapapawi sa alaala ang hirap; 2Co 4:18: nakikita (lechon, shiny things, phone, mga kaharian) vs di-nakikita (Jehova, Kaharian, buhay na walang hanggan); tema sa huli | Ju 16:11; 1Ju 2:17 [Basahin]; 2Co 4:18 |
