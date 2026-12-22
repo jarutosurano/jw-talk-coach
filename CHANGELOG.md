@@ -4,6 +4,20 @@ All notable changes to this project will be documented in this file.
 
 ---
 
+## [4.75.0] - 2026-12-21
+
+### Added
+
+- 10-min talk Dec 25 "Darating ang Araw ni Jehova sa Itinakda Niyang Panahon" (Ezekiel 7:3, 4, 10; rr kab. 6), with
+  outline, summary and the workbook picture. Hook: the seven times "darating" is said in Ezekiel 7:5-7, picked up again
+  in the conclusion. Why: this week's Kayamanan talk.
+- Espirituwal na Hiyas Dec 25, Ezekiel 7-8: Tanong 1 Ezek 7:19 (w24.09 11 ¶14), 10 gems, 3 handang sagot.
+- CBS Dec 21-27, wcg section 2 intro, timeline and kabanata 22 (Jonatan).
+- Watchtower Dec 21-27 "Mga Tunay na Kaibigan—Tutulong sa Iyo na Manatiling Tapat" (w26.10 p. 18-23).
+- `runbooks/reference-library.md`: this week's NWT pages, stored articles, and the wol docs that hold all the wcg
+  section 2 and 3 references.
+- No 5-minute pahayag: the workbook has none this week.
+
 ## [4.74.0] - 2026-12-20
 
 ### Changed

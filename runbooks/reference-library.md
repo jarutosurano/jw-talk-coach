@@ -125,6 +125,10 @@ phrase, then locate the page via its running header (e.g. `GENESIS 21:32-22:14`)
 | Ezekiel 5:8–6:4 / 6:5–7:6 (talababa 6:4, 6:9 sa 1298) / 1 Corinto 9:26–10:18 | 1297 / 1298 / 1754 |
 | 1 Corinto 3:9 / Mikas 2:12 / Juan 13:35 | 1746 / 1437 / 1652 |
 | 1 Samuel 1:1–4:21 (1:1-11 / 1:12–2:1 / 2:2-13 / 2:14-28 / 2:29–3:8 / 3:9–4:4 / 4:5-21) / 1 Samuel 16:4-19 / 24:16–25:13 / 1 Hari 2:14-30 | 451-457 / 475 / 490 / 548 |
+| Ezekiel 6:5–7:6 / 7:7-22 / 7:23–8:10 / 8:11–9:7 | 1298 / 1299 / 1300 / 1301 |
+| 1 Samuel 13:13–14:5 / 14:6-23 / 17:48–18:7 / 18:27–19:13 / 20:6-25 / 20:26-42 / 23:11-26 / 30:25–31:13 | 469 / 470 / 479 / 481 / 483 / 484 / 488 / 499 |
+| 2 Samuel 1:15–2:2 / 4:3–5:5 / 8:15–10:1 / Lucas 1:32, 33 | 502 / 507 / 513 / 1571 |
+| Eclesiastes 4:1–5:1 / Daniel 6:13-27 / Galacia 5:13–6:6 / 1 Tesalonica 4:3–5:4 | 1050 / 1383 / 1787 / 1812 |
 
 **Always still strip footnote markers** — single lowercase letters trailing a word
 (`bisiga` → `bisig`, `kami.c` → `kami.`) — and drop any stray cross-reference digits that
@@ -184,5 +188,9 @@ text stays local. Only short cited excerpts go into committed research/outline f
 | rr | rr kab. 6 "“Dumating Na ang Kawakasan Mo”" (¶6 sa p. 63) | Hiyas Dec 18 Tanong 1 (Ezek 5:1, 2) |
 | wcg21 | wcg Kabanata 21 (Samuel) — Alamin + Tingnan Din references (w92 11/1 8-9, ia kab. 7 p. 61-62 ¶9-13 + full chapter wol 1102013253, w02 12/15 8 ¶5-6, it "Eli, I" ¶5-7, ijwis artikulo 15) | CBS Dec 14-20 |
 | w26.10 | "Pahalagahan ang Bahagi Mo sa mga Himala Ngayon" (p. 12-17; wol 2026602) | Watchtower Dec 14-20 |
+| rr | rr kab. 6 (¶13-16, 19, talababa c; naka-store na) | 10-min talk Dec 25 "Darating ang Araw ni Jehova sa Itinakda Niyang Panahon" |
+| w24.09 | "Liham na Makakatulong sa Atin na Makapagtiis Hanggang Wakas" (p. 8-13, ¶14; wol 2024561) | Hiyas Dec 25 Tanong 1 (Ezek 7:19) |
+| wcg22 | wcg Kabanata 22 (Jonatan) — Alamin + Tingnan Din references (w95 2/1 31, w05 3/15 29, it "Micmas(h)" ¶4, it "Mepiboset" Blg. 2 ¶1, w21.01 20-25, Bible card 23). Lahat ng reference ng Seksiyon 2: wol `1102025997`; Seksiyon 3: `1102025996` | CBS Dec 21-27 |
+| w26.10 | "Mga Tunay na Kaibigan—Tutulong sa Iyo na Manatiling Tapat" (p. 18-23; wol 2026604) | Watchtower Dec 21-27 |
 
 **Note:** `lmd apendise A` (used for 5/10-min talk assignments) is the sample-presentation topic list in the lmd book — each numbered item is a one-line theme + cited scriptures (not a paragraph). E.g., `#18. Inihula ni Jesus ang mga pangyayaring nakikita natin ngayon.—Mat. 24:3, 7, 8, 14; Luc. 21:10, 11.`

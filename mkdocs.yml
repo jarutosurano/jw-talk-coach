@@ -43,6 +43,7 @@ nav:
   - Home: index.md
   - Talks:
     - 10-Minute:
+      - Darating ang Araw ni Jehova sa Itinakda Niyang Panahon: talks/10min/1225-darating-ang-araw-ni-jehova-sa-itinakda-niyang-panahon/index.md
       - Nalulungkot si Jehova sa mga Sumasamba sa Idolo: talks/10min/1218-nalulungkot-si-jehova-sa-mga-sumasamba-sa-idolo/index.md
       - Kung Bakit Hindi Tayo Natatakot Mangaral: talks/10min/1211-kung-bakit-hindi-tayo-natatakot-mangaral/index.md
       - Sumabay sa Makalangit na Karo ni Jehova: talks/10min/1204-sumabay-sa-makalangit-na-karo-ni-jehova/index.md
@@ -76,6 +77,7 @@ nav:
       - 'Security Training — Blg. 2: Pagharap sa mga Seryosong Banta sa Seguridad': talks/30min/s289-security-training-blg2/index.md
   - Watchtower:
     - Dec 2026:
+      - Mga Tunay na Kaibigan—Tutulong sa Iyo na Manatiling Tapat: watchtower/mga-tunay-na-kaibigan/index.md
       - Pahalagahan ang Bahagi Mo sa mga Himala Ngayon: watchtower/bahagi-mo-sa-mga-himala/index.md
       - Maging Mapagpasalamat—Bakit at Paano?: watchtower/maging-mapagpasalamat/index.md
     - Nov 2026:
@@ -104,6 +106,7 @@ nav:
     - Guidelines: field-ministry/guidelines/index.md
   - Espirituwal na Hiyas:
     - Dec 2026:
+      - Ezekiel 7-8: espirituwal-na-hiyas/1225-ezekiel-7-8/index.md
       - Ezekiel 5-6: espirituwal-na-hiyas/1218-ezekiel-5-6/index.md
       - Ezekiel 3-4: espirituwal-na-hiyas/1211-ezekiel-3-4/index.md
       - Ezekiel 1-2: espirituwal-na-hiyas/1204-ezekiel-1-2/index.md
@@ -129,6 +132,7 @@ nav:
       - Isaias 33-35: espirituwal-na-hiyas/0213-isaias-33-35/index.md
   - CBS:
     - Dec 2026:
+      - Dec 21-27: cbs/1225-wcg-kabanata-22/index.md
       - Dec 14-20: cbs/1218-wcg-kabanata-21/index.md
       - Dec 7-13: cbs/1211-wcg-kabanata-20/index.md
       - Nov 30-Dec 6: cbs/1204-wcg-kabanata-19/index.md
