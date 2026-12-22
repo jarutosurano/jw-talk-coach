@@ -126,7 +126,7 @@ Lumaki si Daniel sa panahong hindi tapat kay Jehova ang marami sa Juda at sinako
 Malamang na ang mga magulang ni Daniel ang nagturo sa kaniya ng mga utos ni Jehova. Posibleng nakatulong din ang halimbawa ni propeta Jeremias para magkaroon siya ng lakas ng loob at makapanatiling tapat.
 
 !!! success "Sagot kapag binasa nang malakas (mas malalim)"
-    Sinasabi po sa Daniel 1:8 na "buo ang pasiya" ni Daniel na sundin ang mga utos ni Jehova. Saan niya natutuhan ang mga iyon? Malamang, sa mga magulang niya, kaayon ng Deuteronomio 6:6, 7. Sila ang nagpangalan sa kaniya ng Daniel, na ang ibig sabihin, "Ang Aking Hukom ay Diyos." Kaya posibleng umaasa silang maglilingkod siya kay Jehova. Posibleng nakatulong din ang halimbawa ni propeta Jeremias para magkaroon siya ng lakas ng loob. Ayon nga sa Daniel 9:1, 2, kahit matanda na si Daniel, pinag-aaralan pa rin niya ang mga sinabi ni Jeremias.
+    Sinasabi po sa Daniel 1:8 na "buo ang pasiya" ni Daniel na sundin ang mga utos ni Jehova. Saan niya natutuhan ang mga iyon? Malamang, sa mga magulang niya, kaayon ng Deuteronomio 6:6, 7. Sila ang nagpangalan sa kaniya ng Daniel, na ang ibig sabihin, "Ang Aking Hukom ay Diyos." Kaya posibleng umaasa silang maglilingkod siya kay Jehova. Posibleng nakatulong din ang halimbawa ni propeta Jeremias para magkaroon siya ng lakas ng loob.
 
 **Tanong para ikapit:**
 

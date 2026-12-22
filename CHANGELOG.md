@@ -4,6 +4,16 @@ All notable changes to this project will be documented in this file.
 
 ---
 
+## [4.75.1] - 2026-12-22
+
+### Changed
+
+- Watchtower Dec 27, paragraphs 5-6: cut the last sentence of the spoken answer. Why: it was the longest answer in the
+  script (93 words); the Daniel 9:1, 2 point stays in the bullets.
+- CBS wcg kabanata 22, Larawan C: added that the man is looking toward the woman (script and outline). Why: it is visible
+  in the picture and helps the application.
+- `.gitignore`: added `local-only/` for internal notes.
+
 ## [4.75.0] - 2026-12-21
 
 ### Added

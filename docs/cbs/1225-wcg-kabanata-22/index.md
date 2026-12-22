@@ -209,7 +209,7 @@ Hinanap ni David ang natitira sa pamilya ni Jonatan. Nang malaman niya ang tungk
     - Kapag pinapapili tayo ng boss sa pagitan ng trabaho at ng pagsamba
 - **Magalang pa rin si Jonatan.** Sinabi niya kay Saul ang magagandang ginawa ni David, at nangatuwiran siya: **"Kaya bakit mo papatayin si David nang walang dahilan?"** (1 Sam. 19:4, 5)
 - **Nanatili siyang tapat kay Jehova hanggang sa huli.** **"Ipinakita ni Jonatan na tapat siya kay Jehova at sumama siya sa tatay niya sa digmaan"** laban sa mga Filisteo, ang totoong kaaway nila (wcg p. 107)
-- *Larawan C:* Isang **babaeng naka-puting cardigan,** nakaupo sa mesa na may **dalawang tasa.** Nasa baba niya ang kamay niya at mukhang **malungkot o nag-iisip nang malalim.** Sa likod niya, may **lalaking naka-asul na long sleeves sa harap ng isang altar** sa loob ng isang kabinet
+- *Larawan C:* Isang **babaeng naka-puting cardigan,** nakaupo sa mesa na may **dalawang tasa.** Nasa baba niya ang kamay niya at mukhang **malungkot o nag-iisip nang malalim.** Sa likod niya, may **lalaking naka-asul na long sleeves sa harap ng isang altar** sa loob ng isang kabinet, at **nakalingon siya sa direksiyon ng babae**
 
 **Direktang sagot:**
 

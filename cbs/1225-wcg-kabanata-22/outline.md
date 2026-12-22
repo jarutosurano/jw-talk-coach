@@ -123,7 +123,7 @@ Pinagkunan: wol doc `1102025997` ("Mga Reperensiya Para sa Lakas-Loob na Lumakad
 - **Larawan sa p. 107 (hindi Larawan A-C):** kainan sa isang silid na bato; isang lalaking may korona at mahabang pulang damit, may hawak na sibat, nakatalikod; sa mesa, isang lalaking may balbas na nakabukas ang mga kamay, parang nakikiusap; may iba pang lalaking nakaupo at nanonood.
 - **Larawan A (p. 108):** Caption: "Isang batong panimbang na pim". Maliit, bilog, maitim na bato sa palad ng isang tao.
 - **Larawan B (p. 108):** Caption: "Posibleng lokasyon ng bangin na malapit sa Micmash". Malalim na lambak, matatarik at mabatong dalisdis, kaunting luntian sa ilalim, bato at tuyong halaman sa harapan.
-- **Larawan C (p. 109), walang caption:** babaeng naka-puting cardigan, nakaupo sa mesa na may dalawang tasa, kamay sa baba, mukhang malungkot o nag-iisip. Sa likod, lalaking naka-asul na long sleeves sa harap ng altar sa loob ng kabinet. (Hindi sinasabi kung asawa niya ito; huwag tiyakin.)
+- **Larawan C (p. 109), walang caption:** babaeng naka-puting cardigan, nakaupo sa mesa na may dalawang tasa, kamay sa baba, mukhang malungkot o nag-iisip. Sa likod, lalaking naka-asul na long sleeves sa harap ng altar sa loob ng kabinet, nakalingon sa direksiyon ng babae. (Hindi sinasabi kung asawa niya ito; huwag tiyakin.)
 
 ---
 
