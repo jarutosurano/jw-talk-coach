@@ -4,6 +4,12 @@ All notable changes to this project will be documented in this file.
 
 ---
 
+## [4.75.2] - 2026-12-28
+
+### Changed
+
+- `.gitignore`: added the folder for public talk outline 162. Why: its outline, script and sources stay local only.
+
 ## [4.75.1] - 2026-12-22
 
 ### Changed
