@@ -129,6 +129,12 @@ phrase, then locate the page via its running header (e.g. `GENESIS 21:32-22:14`)
 | 1 Samuel 13:13–14:5 / 14:6-23 / 17:48–18:7 / 18:27–19:13 / 20:6-25 / 20:26-42 / 23:11-26 / 30:25–31:13 | 469 / 470 / 479 / 481 / 483 / 484 / 488 / 499 |
 | 2 Samuel 1:15–2:2 / 4:3–5:5 / 8:15–10:1 / Lucas 1:32, 33 | 502 / 507 / 513 / 1571 |
 | Eclesiastes 4:1–5:1 / Daniel 6:13-27 / Galacia 5:13–6:6 / 1 Tesalonica 4:3–5:4 | 1050 / 1383 / 1787 / 1812 |
+| Isaias 60:1, 2 / 60:18-20 / Efeso 4:17-19 / 6:12 / 2 Timoteo 3:1-5 / Colosas 2:8 | 1163 / 1164 / 1793 / 1796 / 1827 / 1805 |
+| 2 Corinto 4:4 / 11:14 / Apocalipsis 12:9 / 18:21 / 19:19-21 / 20:1, 2 / Genesis 3:4, 5 / Exodo 9:16 ("buháy" may accent) | 1769 / 1777 / 1894 / 1902 / 1903 / 1904 / 46-47 / 137 |
+| 1 Juan 1:5-7 (book-intro page) / 5:19 / Zefanias 1:14-18 / Mateo 5:14-16 / 24:7-12 / 24:12-21 / 24:36-47 | 1870 / 1876 / 1454-1455 / 1489 / 1523 / 1524 / 1525 |
+| Galacia 4:26 / Awit 97:11 / 37:11 / Filipos 2:13-15 / Juan 3:19-21 / Hebreo 10:24, 25 / 11:6 / 2 Pedro 2:19 / 3:9, 10 (crop shows "Jehovah") / 1 Corinto 6:9, 10 | 1786 / 945-946 / 887 / 1799 / 1629 / 1845 / 1846 / 1868 / 1869 / 1748-1749 |
+| 1 Timoteo 6:11-19 (6:19 ends on 1824) / Isaias 48:17 / 65:21-23 / Eclesiastes 5:10 / Gawa 3:19 / 8:12 / 8:31-36 / 1 Pedro 3:21; 4:2 | 1823-1824 / 1146 / 1171 / 1051 / 1671 / 1680 / 1681 / 1863 |
+| Mateo 13:22 / 16:24, 25 / 22:37, 38 / 28:19, 20 / 2 Corinto 10:4, 5 / Deuteronomio 30:11-14 | 1504 / 1511 / 1521 / 1534 / 1775 / 358 |
 
 **Always still strip footnote markers** — single lowercase letters trailing a word
 (`bisiga` → `bisig`, `kami.c` → `kami.`) — and drop any stray cross-reference digits that
@@ -192,5 +198,7 @@ text stays local. Only short cited excerpts go into committed research/outline f
 | w24.09 | "Liham na Makakatulong sa Atin na Makapagtiis Hanggang Wakas" (p. 8-13, ¶14; wol 2024561) | Hiyas Dec 25 Tanong 1 (Ezek 7:19) |
 | wcg22 | wcg Kabanata 22 (Jonatan) — Alamin + Tingnan Din references (w95 2/1 31, w05 3/15 29, it "Micmas(h)" ¶4, it "Mepiboset" Blg. 2 ¶1, w21.01 20-25, Bible card 23). Lahat ng reference ng Seksiyon 2: wol `1102025997`; Seksiyon 3: `1102025996` | CBS Dec 21-27 |
 | w26.10 | "Mga Tunay na Kaibigan—Tutulong sa Iyo na Manatiling Tapat" (p. 18-23; wol 2026604) | Watchtower Dec 21-27 |
+| g93 / w99 / g89 / g99 / w93 / ip2 / w24.07 / w13 / w25.08 / w24.05 / w23.08 / w24.03 / mrt80 / wp26.1 / jw | Outline 162 references (g93 6/8 19-22, w99 10/15 3-7, g89 7/22 10-13, g99 12/8 3-12, w93 3/1 8-18, ip-2 kab. 21) + current-understanding articles (w13 7/15 alipin, w24.07 Isa 60:1 babae, w25.08, w24.05, w23.08, w24.03) + intro material (jw.org AI article, wp26 Blg. 1, cybercrime) | Blg. 162 (local only; research in its git-ignored folder) |
+| bh19 / bhs19 / w02 / w06 / lff46 / lff47 | bh kab. 19 (wol 1102005149) + bhs kab. 19 (1102015159) + w02 4/1 "Bakit ba Magpapabautismo?" (2002243) + w06 4/1 "Pag-abot sa mga Kahilingan sa Kristiyanong Bautismo" (2006245) + lff aralin 46, 47 | Blg. 90 "Abutin ang Tunay na Buhay!" |
 
 **Note:** `lmd apendise A` (used for 5/10-min talk assignments) is the sample-presentation topic list in the lmd book — each numbered item is a one-line theme + cited scriptures (not a paragraph). E.g., `#18. Inihula ni Jesus ang mga pangyayaring nakikita natin ngayon.—Mat. 24:3, 7, 8, 14; Luc. 21:10, 11.`

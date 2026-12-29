@@ -4,6 +4,24 @@ All notable changes to this project will be documented in this file.
 
 ---
 
+## [4.76.0] - 2026-12-29
+
+### Added
+
+- Public talk Blg. 90 "Abutin ang Tunay na Buhay!" draft v2 (`docs/talks/30min/90-abutin-ang-tunay-na-buhay/`) plus
+  its outline, exact NWT texts, sources and five red-team reports (`talks/30min/90-abutin-ang-tunay-na-buhay/`). Target
+  25 minutes including the outline's ~4-minute video. Why: Jayr's next 30-minute assignment; he asked for the outline's
+  points in simple words rather than word for word. The video is not public on jw.org, so the after-video part is a
+  template to fill once the A/V team supplies it.
+- Nav entry for Blg. 90 under 30-minute talks.
+- `runbooks/reference-library.md`: article rows (Blg. 162 and Blg. 90 research) and new NWT page locations. Why: so
+  the next lookup doesn't redo the crops.
+
+### Notes
+
+- Blg. 162 "Kaligtasan Mula sa Isang Sanlibutan ng Kadiliman" draft v2 was written the same day but stays local only
+  (git-ignored since 4.75.2).
+
 ## [4.75.2] - 2026-12-28
 
 ### Changed
