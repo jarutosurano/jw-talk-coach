@@ -37,5 +37,3 @@ local-only/
 # Local backups of instruction files (e.g. CLAUDE.md.bak-2026-10-30)
 *.bak-*
 
-# Outline 162: local only until Jayr says to publish (outline, script, sources)
-talks/30min/162-kaligtasan-mula-sa-isang-sanlibutan-ng-kadiliman/

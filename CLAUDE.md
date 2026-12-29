@@ -49,7 +49,7 @@ runbook it must read. If this file and a runbook disagree, this file wins.
 - Folder names: talks/Hiyas/CBS/field ministry `MMDD-short-title` (MMDD = meeting date; lowercase, hyphens);
   30-min `[outline-number]-title`; Watchtower a short title slug (per-type examples in the runbooks). Files inside: `outline.md`, `index.md`, `summary.md`.
 - **Every published `.md` needs YAML frontmatter** (`title: 'Your Title Here'`), and every new page needs a nav entry
-  in `mkdocs.yml` (`nav:` defines the labels). 10-min, 5-min, Hiyas, CBS and Watchtower: latest first. 30-min: leave as is.
+  in `mkdocs.yml` (`nav:` defines the labels). 10-min, 5-min, Hiyas, CBS and Watchtower: latest first. 30-min: by outline number (special talks last).
 
 ## Copyrighted material and secrets: NEVER commit or publish
 

@@ -4,6 +4,20 @@ All notable changes to this project will be documented in this file.
 
 ---
 
+## [4.77.0] - 2026-12-29
+
+### Added
+
+- Public talk Blg. 162 "Kaligtasan Mula sa Isang Sanlibutan ng Kadiliman" draft v2 (`docs/talks/30min/162-kaligtasan-mula-sa-isang-sanlibutan-ng-kadiliman/`)
+  plus its outline, exact NWT texts, sources, intro fact-check and five red-team reports (`talks/30min/162-kaligtasan-mula-sa-isang-sanlibutan-ng-kadiliman/`).
+  Why: Jayr asked to publish it.
+
+### Changed
+
+- `.gitignore`: removed the Blg. 162 line (it was local only until Jayr said to publish).
+- 30-minute nav sorted by outline number (11, 33, 90, 162, 184, then the s289 special talk); CLAUDE.md and
+  `runbooks/publishing.md` updated to match. Why: Jayr asked for it.
+
 ## [4.76.0] - 2026-12-29
 
 ### Added

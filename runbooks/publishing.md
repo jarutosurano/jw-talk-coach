@@ -69,7 +69,7 @@ The site uses MkDocs Material's header tabs (`navigation.tabs`) with 4 top-level
 | **Field Ministry** | Demo/arrangement scripts + guidelines | Add under `Field Ministry:` in nav |
 | **Notes** | 4 fixed pages: Later, Shepherding, Gems, Illustrations | Add an entry at the top of the right page (`docs/notes/<category>/index.md`): `## title`, an italic date + source line, then bullets. Later = open questions (move or delete when answered). Public: Shepherding never names or describes real people. No new nav entries needed. |
 
-Nav labels: talk = its title; Hiyas = the reading (`Jeremias 47-48`); CBS = week range (`Oct 26-Nov 1`); Watchtower = article title (quote it if it contains `:` or `"`). Latest first, except 30-min.
+Nav labels: talk = its title; Hiyas = the reading (`Jeremias 47-48`); CBS = week range (`Oct 26-Nov 1`); Watchtower = article title (quote it if it contains `:` or `"`). Latest first, except 30-min: sorted by outline number, special talks (e.g. s289) last.
 
 **Nav structure rules (Jayr 2026-11-20: "easy to navigate, simple to understand", for the long term):**
 
