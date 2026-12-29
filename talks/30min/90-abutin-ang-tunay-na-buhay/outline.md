@@ -17,11 +17,11 @@
 | # | Section | Outline | 25-min target |
 |---|---|---|---|
 | 0+1 | INTRO + ANO ANG TUNAY NA BUHAY? | 3 | 1.5 + 2.5 |
-| 2 | BAKIT KAILANGAN NATING ABUTIN ANG TUNAY NA BUHAY? | 6 | 4 |
-| 3 | PAANO KA MANGHAHAWAKANG MAHIGPIT SA TUNAY NA BUHAY? | 8 | 6 |
-| 4 | MADALING ABUTIN ANG TUNAY NA BUHAY (with the ~4-min video) | 10 | 8.5 (video ~4 + 4.5 spoken) |
-| 5 | ABUTIN NA NGAYON ANG TUNAY NA BUHAY + CONCLUSION | 3 | 1 + 1.5 |
-|   | **Total** | **30** | **25** |
+| 2 | BAKIT KAILANGAN NATING ABUTIN ANG TUNAY NA BUHAY? | 6 | 3 |
+| 3 | PAANO KA MANGHAHAWAKANG MAHIGPIT SA TUNAY NA BUHAY? | 8 | 5.5 |
+| 4 | MADALING ABUTIN ANG TUNAY NA BUHAY (with the ~4-min video) | 10 | 7.5 (video ~4 + 3.5 spoken) |
+| 5 | ABUTIN NA NGAYON ANG TUNAY NA BUHAY + CONCLUSION | 3 | 1.5 + 1.5 |
+|   | **Total** | **30** | **23** |
 
 Spoken words at Jayr's pace (~118/min): ~2,470 for ~21 spoken minutes + the video.
 
@@ -119,3 +119,5 @@ None. Video: *Abutin ang Tunay na Buhay!* (~4 min), Section 4.
 <!-- Struggles, goals, audience, intro ideas, decisions. -->
 
 - Section 4 needs the video file ready with the A/V team; after it, discuss what helped the people in the video (the outline asks for this).
+- **v3 concept (Jayr, Dec 29, 2026):** he found the v2 intro unappealing and asked for one simple story that runs through every section, 3 Ps in Section 3, "ngayon, not later" in Section 5, and a closing scene. Story: Ana and the father who prepares a home abroad (illustration, not a real experience). It leads into w06 4/1 ¶15 (child holding the father's hand). Guardrail: the home = paradise earth, not heaven (Sec. 1), and Jehovah is not far away (Sec. 4). v2 is in git at f3983de.
+- **v4 concept (Jayr, Dec 29, 2026):** v3 (Ana) felt long and boring; he wants fewer words, some humor, and pauses to ponder. His idea: Filipinos leave for Canada for a "greener pasture". Key text is Deu 30:13, "Wala rin ito sa kabilang ibayo ng dagat". 10 marked pauses, 3 Ps (Pag-aaral, Pagbabago, Pag-aalay). v3 is saved in `drafts/v3-ana.md`.

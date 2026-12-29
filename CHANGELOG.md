@@ -4,6 +4,20 @@ All notable changes to this project will be documented in this file.
 
 ---
 
+## [4.78.0] - 2026-12-29
+
+### Changed
+
+- Public talk Blg. 90 "Abutin ang Tunay na Buhay!" rewritten as v5. One picture now runs through the whole talk: we
+  crossed the sea for a "greener pasture", but the real life is not "sa kabilang ibayo ng dagat" (Deu 30:13). Shorter
+  lines, marked pauses, light humor, and 3 Ps for the steps (Pag-aaral, Pagbabago, Pag-aalay). Why: Jayr found the
+  earlier versions long and unappealing. Five red-team reviews of v4 were applied. The after-video part is still a
+  template until he has the video.
+
+### Added
+
+- `talks/30min/90-abutin-ang-tunay-na-buhay/drafts/v3-ana.md`: the unused story version, kept for reference.
+
 ## [4.77.0] - 2026-12-29
 
 ### Added
