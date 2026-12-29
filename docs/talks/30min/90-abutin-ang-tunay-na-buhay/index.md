@@ -12,7 +12,7 @@ title: 'Abutin ang Tunay na Buhay!'
     Ipaliwanag kung ano ang tunay na buhay at kung bakit dapat natin itong abutin. Pasiglahin ang mga nag-aatubili pang mag-alay at magpabautismo na kumilos na agad. Maging masigla at positibo sa pagtulong sa mga interesado na maramdaman ang malasakit at tulong ni Jehova sa kanila.
 
 !!! note "Tungkol sa script na ito"
-    DRAFT v8 (Dec 29, 2026): binuksan sa sariling karanasan ng tagapagsalita. **[PAUSE]** = 2-3 segundo, tumingin sa kanila, huwag punan ang katahimikan. *(Italic sa panaklong)* = kilos, hindi binabasa. Eksaktong NWT ang lahat ng teksto.
+    DRAFT v9 (Dec 29, 2026): binuksan sa sariling karanasan ng tagapagsalita. **[PAUSE]** = 2-3 segundo, tumingin sa kanila, huwag punan ang katahimikan. *(Italic sa panaklong)* = kilos, hindi binabasa. Eksaktong NWT ang lahat ng teksto.
 
 ---
 
@@ -24,25 +24,23 @@ Bakit po tayo pumunta sa Canada?
 
 Greener pasture? Magandang buhay?
 
-Kami po ng asawa ko, pumunta kami rito dahil mas maganda raw ang health care sa Canada. Dumating kami noong April 2022. Ang saya namin! Sa wakas, nandito na kami. Bubuti na ang buhay namin. Mag-e-enjoy na kami. At hindi na kami mag-aalala sa kalusugan namin, kasi ang Canada, top daw sa health care sa buong mundo!
+Kami po ng asawa ko, pumunta kami rito dahil maganda ang health care sa Canada. Dumating kami noong April 2022. Ang saya namin! Sa wakas, nandito na kami. Bubuti na ang buhay namin. Mag-e-enjoy na kami. At hindi na kami mag-aalala sa kalusugan namin, kasi kilala ang Canada sa health care!
 
 At ganoon na nga. After four months, talagang na-enjoy ko ang health care ng Canada. *(ngumiti)*
 
-Hindi lang isa. Dalawang ospital pa!
+Hindi lang isang ospital. Dalawa!
 
 Sa una, nag-check in ako ng one night. Nabitin yata ako, kaya nag-check in ulit ako sa pangalawa: five nights! May libreng breakfast. May wristband pa ako, parang all-inclusive resort! *(hayaan silang tumawa)*
 
 Pag-check out ko, wala akong binayaran. Kahit isang sentimo. Walang resibo. Walang guard sa exit na magtatanong, "Sir, bayad na po ba kayo?" Iba talaga ang Canada!
 
-A couple of days later, may tumawag. Nurse, galing sa ospital. Hindi raw pala covered ng insurance ko. Puwede ko raw bang bayaran ang hospital bill: fifteen thousand dollars.
+A couple of days later, may tumawag. Nurse, galing sa ospital. Sabi niya, hindi pala covered ng insurance ko. Tinanong niya kung puwede kong bayaran ang bill: fifteen thousand dollars.
 
 *(huminto)*
 
 Sabi ko, "Ma'am… sorry. We have no money." *(hayaan silang tumawa)*
 
-Mula noon, hindi na tumawag ang nurse. Quits na yata kami! *(ngumiti)*
-
-Pero isipin po natin. Kahit gaano kaganda ang health care, nagkakasakit pa rin tayo. Kahit nasa greener pasture na tayo, may kulang pa rin.
+Pero isipin po natin. Nasa greener pasture na kami, pero na-ospital pa rin ako. Kahit gaano kaganda ang health care, nagkakasakit pa rin tayo.
 
 **[PAUSE]**
 
@@ -62,6 +60,8 @@ Tapos… less sleep. More work. More eat! *(hayaan silang tumawa)*
 
 Minsan, nagpa-picture kami sa snow. Pinost namin. May nag-comment: "Wow, ang yaman mo na!"
 
+*(huminto)*
+
 Kung alam mo lang. *(ngumiti)*
 
 Ito ba talaga ang buhay na gusto natin?
@@ -79,13 +79,11 @@ Mayayaman na sila. Pero may kailangan pa rin silang abutin. Kaya hindi pala pera
 
 Ano ang tunay na buhay? Sa bersikulo 12, ang tawag dito ay **"buhay na walang hanggan."** Sabi ng referensya natin, mabubuhay tayo "gaya ng orihinal na nilayon ng Diyos para sa atin." Walang pagtanda. Walang kamatayan. At walang sakit!
 
-Kaya sa mga nurse natin dito, pasensiya na po. Mawawalan kayo ng trabaho! *(hayaan silang tumawa)* Pero sa tingin ko, kayo pa ang unang matutuwa.
-
-Saan? Sabi ng Awit 37:29: **"Ang mga matuwid ang magmamay-ari ng lupa, At titira sila roon magpakailanman."** Dito mismo sa lupa, kapag paraiso na ito.
+At saan tayo titira? Sabi ng Awit 37:29: **"Ang mga matuwid ang magmamay-ari ng lupa, At titira sila roon magpakailanman."** Dito mismo sa lupa, kapag paraiso na ito.
 
 Magkano naman kaya iyon? Fifteen thousand nga, hindi ko na kaya. Buhay na walang hanggan pa?
 
-Pero regalo ito ni Jehova. Bayad na, dahil sa sakripisyo ni Jesus. At walang tatawag sa inyo makalipas ang ilang araw! *(ngumiti)*
+Pero regalo ito ni Jehova sa tapat na mga lingkod niya. *(seryoso, mabagal)* May nagbayad: si Jesus. Buhay niya ang ibinigay niya.
 
 Gusto ni Jehova na ibigay ito sa iyo. *(tumingin sa kanila)* Oo. Sa iyo.
 
@@ -118,7 +116,7 @@ Ang ilan sa atin, naglilinis ng magagandang bahay, pero iba ang nakatira. Ang il
 
 Ngayon, pakinggan ang pangako ni Jehova sa Isaias 65:21, 22: **"Magtatayo sila ng mga bahay at titira sa mga iyon."** **"Hindi sila magtatayo pero iba ang titira."** At sa bersikulo 23: **"Hindi sila magpapagod nang walang saysay, At hindi sila magsisilang ng mga anak na magdurusa."**
 
-Iyan ang tunay na buhay.
+Kung kayo po iyon, nakikita ni Jehova ang pagod ninyo. At hindi ito habang panahon. Iyan ang tunay na buhay.
 
 ### Lilipas ang iba
 
@@ -133,7 +131,7 @@ Hindi masama ang magtrabaho. Kailangan natin iyon. Pero sayang naman kung makuha
 
 ---
 
-## 3 — PAANO KA MANGHAHAWAKANG MAHIGPIT SA TUNAY NA BUHAY? [4.5 minuto]
+## 3 — PAANO KA MANGHAHAWAKANG MAHIGPIT SA TUNAY NA BUHAY? [5 minuto]
 
 Paano natin kinaya rito? Ang lamig. Ang pagod. Ang lungkot tuwing may okasyon sa Pilipinas, at wala tayo roon. Bakit natin tiniis ang lahat ng iyon?
 
@@ -148,29 +146,25 @@ Ganiyan din sa tunay na buhay. Pag-ibig ang magpapakilos sa atin. Buksan po nati
 !!! quote "Mateo 22:37, 38"
     Sinabi niya rito: “‘Dapat mong ibigin si Jehova na iyong Diyos nang buong puso mo at nang buong kaluluwa mo at nang buong pag-iisip mo.’ Ito ang pinakamahalaga at unang utos.
 
-Kapag mahal natin si Jehova, gusto nating maging kaniya. Kaya **==para maabot ang tunay na buhay, kailangan nating mabautismuhan bilang Kristiyanong lingkod ni Jehova==**.
+Kapag mahal natin si Jehova, gusto nating maging kaniya. Kaya **==para maabot ang tunay na buhay, kailangan nating mabautismuhan bilang Kristiyanong lingkod ni Jehova==**. Sabi ng 1 Pedro 3:21, ang bautismo ay **"nagliligtas din ngayon sa inyo."**
 
 Ano ang mga hakbang? Tatlong P. *(magpakita ng tatlong daliri)* **Pag-aaral. Pagbabago. Pag-aalay.**
 
 ### Pag-aaral
 
-Naaalala n'yo pa po ba noong nag-review tayo ng English? Pati sa jeep, kinakausap natin ang sarili natin! *(hayaan silang tumawa)*
+Sinabi ni Jesus sa panalangin niya kay Jehova, sa Juan 17:3: **"Para magkaroon sila ng buhay na walang hanggan, kailangan nilang makilala ka, ang tanging tunay na Diyos, at ang isinugo mo, si Jesu-Kristo."**
 
-Mas sulit mag-aral para sa buhay na walang hanggan. Sinabi ni Jesus sa panalangin niya kay Jehova, sa Juan 17:3: **"Para magkaroon sila ng buhay na walang hanggan, kailangan nilang makilala ka, ang tanging tunay na Diyos, at ang isinugo mo, si Jesu-Kristo."**
-
-At hindi natin kailangang mag-aral nang mag-isa. Sabi ng isang opisyal mula sa Etiopia, sa Gawa 8:31: **"Hindi ko ito maiintindihan kung walang magtuturo sa akin."** Kaya may Bible study. Puwede n'yong itanong doon, "Bakit tayo nagkakasakit? Makikita ko pa ba ang mga mahal ko na namatay?" At libre po iyon. Totoong libre!
+At hindi natin kailangang mag-aral nang mag-isa. Sabi ng isang opisyal mula sa Etiopia, sa Gawa 8:31: **"Hindi ko ito maiintindihan kung walang magtuturo sa akin."** Kaya may Bible study, at may mga pulong na gaya nito. Puwede n'yong itanong doon, "Bakit tayo nagkakasakit? Makikita ko pa ba ang mga mahal ko na namatay?" At libre po iyon. Totoong libre!
 
 ### Pagbabago
 
-Habang nakikilala natin si Jehova, may mga bagay sa buhay natin na gusto na nating baguhin. Sabi ng Gawa 3:19: **"Kaya magsisi kayo at manumbalik para mapatawad ang inyong mga kasalanan."** Pinagsisisihan natin ang mali, at namumuhay na tayo sa paraang gusto niya.
+Habang nakikilala natin si Jehova, lalo tayong nagtitiwala sa mga pangako niya. At may mga bagay na gusto na nating baguhin. Sabi ng Gawa 3:19: **"Kaya magsisi kayo at manumbalik para mapatawad ang inyong mga kasalanan."** Pinagsisisihan natin ang mali, at namumuhay na tayo sa paraang gusto niya.
 
 Mahirap ba? Minsan. Pero noong bagong dating tayo, may kababayang nagturo sa atin kung paano sumakay ng bus, at kung saan may murang jacket. Ganiyan din dito. Tutulungan tayo ng mga kapatid. Sabi ng Kawikaan 13:20: **"Ang lumalakad na kasama ng marurunong ay magiging marunong."**
 
 ### Pag-aalay
 
-May isang araw na nagdesisyon tayo: "Aalis na ako." Sa puso lang muna natin iyon. Pero pagdating sa airport, alam na ng lahat. Isa lang ang aalis, isang jeep ang naghatid! *(hayaan silang tumawa, huminto, saka magseryoso)*
-
-Sa pag-aalay, nangangako tayo kay Jehova sa panalangin na siya lang ang sasambahin natin, at uunahin natin ang kalooban niya. Tayo lang at si Jehova. Pero sa bautismo, nakikita na ng lahat. Buksan po natin ang Mateo kabanata 16, bersikulo 24 at 25. Pansinin kung ano ang iiwan natin, at kung ano ang pangako.
+Sa pag-aalay, nangangako tayo kay Jehova sa panalangin. Siya lang ang sasambahin natin. Kalooban niya ang uunahin natin. Buksan po natin ang Mateo kabanata 16, bersikulo 24 at 25. Pansinin kung ano ang iiwan natin, at kung ano ang pangako.
 
 *[Basahin ang Mateo 16:24, 25]*
 
@@ -178,6 +172,10 @@ Sa pag-aalay, nangangako tayo kay Jehova sa panalangin na siya lang ang sasambah
     Pagkatapos, sinabi ni Jesus sa mga alagad niya: “Kung gusto ng isa na sumunod sa akin, dapat niyang itakwil ang kaniyang sarili at buhatin ang kaniyang pahirapang tulos at patuloy akong sundan. Dahil ang sinumang gustong magligtas ng buhay niya ay mamamatay; pero ang sinumang mamatay alang-alang sa akin ay muling mabubuhay.
 
 May iiwan tayo: ang sarili nating kagustuhan. At handa tayong magtiis bilang tagasunod ni Jesus. Pero ang pangako niya, buhay. Walang nalulugi kay Jehova.
+
+May isang araw na nagdesisyon tayo: "Aalis na ako." Sa puso lang muna natin iyon. Pero pagdating sa airport, alam na ng lahat. Isa lang ang umalis, isang jeep ang naghatid! *(hayaan silang tumawa, huminto, saka magseryoso)*
+
+Ganiyan ang pag-aalay. Tayo lang at si Jehova ang nakakaalam. Pero sa bautismo, nakikita na ng lahat.
 
 **Pag-aaral. Pagbabago. Pag-aalay.** *(tatlong daliri)* Tanungin natin ang sarili: "Alin sa tatlo ang susunod kong hakbang?"
 
@@ -199,11 +197,13 @@ Pakinggan po ninyo ang sinabi ni Moises sa Deuteronomio 30:11. Ang utos ng Diyos
 
 Hindi kailangan ng visa. Hindi kailangan ng English exam. May hinihiling si Jehova, oo. Pero hindi higit sa kaya natin. Sabi ng bersikulo 14, ang salita niya ay **"napakalapit sa inyo, nasa mismong bibig ninyo at puso, para maisagawa ninyo ito."** *(iabot ang kamay)* Abot-kamay na. Kaya **==madaling abutin ang tunay na buhay==**.
 
-Naaalala n'yo po ang opisyal mula sa Etiopia? Ito pa ang tanong niya, sa Gawa 8:36: **"Ano ang nakahahadlang sa akin na magpabautismo?"**
+Balikan po natin ang opisyal mula sa Etiopia. Tanong niya sa Gawa 8:36: **"Ano ang nakahahadlang sa akin na magpabautismo?"** Hindi na niya ito ipinagpaliban. Nagpabautismo siya agad.
+
+Tayo po, ano ang nakahahadlang sa atin?
 
 **[PAUSE]**
 
-Busy ba tayo? Marami sa atin, dalawa ang trabaho. Naiintindihan iyan ni Jehova. Kaya may paalaala si Jesus sa Mateo 13:22: puwedeng sakalin ng **"mga kabalisahan sa sistemang ito"** ang natutuhan natin. Kahit kaunting oras, simulan na natin.
+Busy ba tayo? Marami sa atin, dalawa ang trabaho. Naiintindihan iyan ni Jehova. Pero may paalaala si Jesus sa Mateo 13:22: puwedeng sakalin ng **"mga kabalisahan sa sistemang ito"** ang natutuhan natin. Huwag nating hayaang iyan ang pumigil sa atin na magpabautismo.
 
 Natatakot ba tayo na baka hindi natin kaya? Normal lang po iyon. May magandang ilustrasyon ang referensya natin: isang batang naglalakad nang mag-isa. Takot siya. Pero kapag hawak niya ang kamay ng tatay niya, panatag na siya.
 
@@ -211,7 +211,7 @@ Naaalala n'yo po ba ang unang gabi n'yo rito? Tahimik ang kuwarto. Malayo ang pa
 
 **[PAUSE]**
 
-Nakikita tayo ni Jehova noon. At hanggang ngayon, inaabot niya ang kamay natin.
+Pero noon pa, nakikita na tayo ni Jehova. At hanggang ngayon, inaabot niya ang kamay natin. Sabi ng Filipos 2:13, ibinibigay niya ang **"pagnanais at lakas para kumilos."**
 
 Panoorin po natin ang ilang estudyante sa Bibliya na nagpabautismo. Pansinin natin: ano ang naging hamon nila, at ano ang nakatulong sa kanila?
 
@@ -242,25 +242,25 @@ Ang bilis ng panahon, 'no? Ganiyan din kapag sinasabi natin, "Saka na ako mag-aa
 
 Noong panahon ni Noe, busy rin ang mga tao. Sabi ni Jesus sa Mateo 24:39: **"hindi sila nagbigay-pansin hanggang sa dumating ang Baha."** Ganiyan din ang marami ngayon. Pero malapit nang magwakas ang sistemang ito.
 
-Bakit hindi pa dumarating ang wakas? Sabi ng 2 Pedro 3:9 tungkol kay Jehova: **"matiisin siya sa inyo dahil hindi niya gustong mapuksa ang sinuman kundi gusto niya na ang lahat ay magsisi."** Hinihintay niya tayo. At ayon sa Filipos 2:13, siya pa ang nagbibigay sa atin ng **"pagnanais at lakas para kumilos."**
+Bakit hindi pa dumarating ang wakas? Sabi ng 2 Pedro 3:9 tungkol kay Jehova: **"matiisin siya sa inyo dahil hindi niya gustong mapuksa ang sinuman kundi gusto niya na ang lahat ay magsisi."** Hinihintay niya tayo.
 
 Kaya **==abutin na natin ngayon ang tunay na buhay==**. Hindi mamaya. Hindi bukas. Ngayon.
 
 ---
 
-## CONCLUSION [2 minuto]
+## CONCLUSION [1.5 minuto]
 
 Isipin po natin: nasa Paraiso na tayo. Sa wakas, greener pasture na talaga. Green na green! *(ngumiti)*
 
 Wala nang ospital. Wala nang bill. Wala nang nagpapaalam sa airport. Wala nang magulang na sa cellphone lang nakikita ang anak niya.
 
-Paano tayo makakarating doon? **Pag-aaral. Pagbabago. Pag-aalay.** *(tatlong daliri)*
+Paano tayo makakarating doon? **Pag-aaral. Pagbabago. Pag-aalay.** *(tatlong daliri)* At **bautismo**.
 
 Kung hindi pa kayo nag-aaral ng Bibliya, lapitan n'yo po ako, o ang nag-imbita sa inyo, pagkatapos ng pulong. Kahit isang tanong lang. Doon tayo magsimula.
 
-At baka matagal na po kayong nakaupo rito. Alam n'yo nang ito ang katotohanan. Mahal n'yo na si Jehova. Ano pa po ang hinihintay natin? Kausapin n'yo ang isang elder ngayong umaga, bago kayo umuwi. Matutuwa silang tulungan kayo.
+At baka matagal na po kayong dumadalo rito. Kung alam n'yo nang ito ang katotohanan, at mahal n'yo na si Jehova, kausapin n'yo po ang isang elder ngayong umaga. Kung natatakot kayo, sabihin n'yo rin iyon. Matutuwa siyang tulungan kayo.
 
-At tayong mga bautismado na, huwag tayong bibitaw. Tulungan natin sila.
+Tayong mga bautismado na, huwag tayong bibitaw. Tulungan natin ang mga umaabot pa lang.
 
 Tumawid tayo ng dagat para sa mas magandang buhay.
 

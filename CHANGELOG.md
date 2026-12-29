@@ -4,6 +4,15 @@ All notable changes to this project will be documented in this file.
 
 ---
 
+## [4.80.0] - 2026-12-29
+
+### Changed
+
+- Public talk Blg. 90 v9: applied the fixes from five red-team reviews of v8. Ends the opening story earlier, drops two
+  jokes and the punch line beside the ransom, restores 1 Pedro 3:21, adds the meetings, moves Filipos 2:13 to where fear
+  is discussed, and reorders the dedication part (Mateo 16:24, 25 first, then the airport, then baptism). Why: the
+  outline's note to encourage those who hesitate was only partly met.
+
 ## [4.79.0] - 2026-12-29
 
 ### Changed
