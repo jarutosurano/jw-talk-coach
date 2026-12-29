@@ -4,6 +4,15 @@ All notable changes to this project will be documented in this file.
 
 ---
 
+## [4.79.0] - 2026-12-29
+
+### Changed
+
+- Public talk Blg. 90 "Abutin ang Tunay na Buhay!" v8: opens with the speaker's own experience, which comes back in
+  Section 1 and the conclusion. Section 3 is shorter; Section 4 and the conclusion speak more directly to people who
+  hesitate to get baptized. Why: Jayr felt v5 wasn't refined, and it only partly met the outline's note to the speaker.
+  The site version leaves out names and exact details; the after-video part is still a template.
+
 ## [4.78.0] - 2026-12-29
 
 ### Changed
