@@ -12,7 +12,7 @@ title: 'Abutin ang Tunay na Buhay!'
     Ipaliwanag kung ano ang tunay na buhay at kung bakit dapat natin itong abutin. Pasiglahin ang mga nag-aatubili pang mag-alay at magpabautismo na kumilos na agad. Maging masigla at positibo sa pagtulong sa mga interesado na maramdaman ang malasakit at tulong ni Jehova sa kanila.
 
 !!! note "Tungkol sa script na ito"
-    DRAFT v9 (Dec 29, 2026): binuksan sa sariling karanasan ng tagapagsalita. **[PAUSE]** = 2-3 segundo, tumingin sa kanila, huwag punan ang katahimikan. *(Italic sa panaklong)* = kilos, hindi binabasa. Eksaktong NWT ang lahat ng teksto.
+    DRAFT v10 (Dec 29, 2026): binuksan sa sariling karanasan ng tagapagsalita. **[PAUSE]** = 2-3 segundo, tumingin sa kanila, huwag punan ang katahimikan. *(Italic sa panaklong)* = kilos, hindi binabasa. Eksaktong NWT ang lahat ng teksto.
 
 ---
 
@@ -24,7 +24,7 @@ Bakit po tayo pumunta sa Canada?
 
 Greener pasture? Magandang buhay?
 
-Kami po ng asawa ko, pumunta kami rito dahil maganda ang health care sa Canada. Dumating kami noong April 2022. Ang saya namin! Sa wakas, nandito na kami. Bubuti na ang buhay namin. Mag-e-enjoy na kami. At hindi na kami mag-aalala sa kalusugan namin, kasi kilala ang Canada sa health care!
+Kami po ng asawa ko, pumunta kami rito dahil maganda ang health care sa Canada. Dumating kami noong April 2022. Ang saya namin! Sa wakas, nandito na kami. Bubuti na ang buhay namin. Mag-e-enjoy na kami.
 
 At ganoon na nga. After four months, talagang na-enjoy ko ang health care ng Canada. *(ngumiti)*
 
@@ -32,39 +32,49 @@ Hindi lang isang ospital. Dalawa!
 
 Sa una, nag-check in ako ng one night. Nabitin yata ako, kaya nag-check in ulit ako sa pangalawa: five nights! May libreng breakfast. May wristband pa ako, parang all-inclusive resort! *(hayaan silang tumawa)*
 
-Pag-check out ko, wala akong binayaran. Kahit isang sentimo. Walang resibo. Walang guard sa exit na magtatanong, "Sir, bayad na po ba kayo?" Iba talaga ang Canada!
+Pag-check out ko, wala akong binayaran. Kahit isang sentimo. Walang resibo. Walang guard sa exit na magche-check kung nakabayad ka na. Iba talaga ang Canada!
 
-A couple of days later, may tumawag. Nurse, galing sa ospital. Sabi niya, hindi pala covered ng insurance ko. Tinanong niya kung puwede kong bayaran ang bill: fifteen thousand dollars.
+A couple of days later, may tumawag. Nurse, galing sa ospital. Sabi niya, hindi pala covered ng insurance ko. Tinanong niya kung puwede kong bayaran ang bill: about 15K!
 
 *(huminto)*
 
 Sabi ko, "Ma'am… sorry. We have no money." *(hayaan silang tumawa)*
 
-Pero isipin po natin. Nasa greener pasture na kami, pero na-ospital pa rin ako. Kahit gaano kaganda ang health care, nagkakasakit pa rin tayo.
+Pero kahit ganoon, kung ikukumpara natin ang buhay sa Pinas at ang buhay sa Canada, masasabi nating mas umaangat tayo rito. Kahit papaano, kapag matiyaga ka at masipag, may mararating ka. Nakakabayad ng bills. Nakakapagpadala sa pamilya. At minsan, may naitatabi pa.
+
+Kaya lang, kahit gaano ka kasipag… nagkakasakit ka pa rin.
 
 **[PAUSE]**
 
-Ang sabi ng Bibliya, may mas maganda pa. Ang tawag dito ay **"tunay na buhay."** At iyan ang pag-uusapan natin ngayong umaga: **Abutin ang Tunay na Buhay!**
+Pero alam n'yo po ba, may mas maganda pang buhay na puwede nating abutin?
+
+Tinatawag ito ng Bibliya na **"tunay na buhay."** At iniimbitahan tayo ni Jehova ngayong umaga: **Abutin ang Tunay na Buhay!**
 
 ---
 
 ## 1 — ANO ANG TUNAY NA BUHAY? [3 minuto]
 
-Maraming goal kung bakit tayo nandito. Trabaho. Bahay. Pera. Iniisip ng iba, kapag nakuha na nila iyon, ito na ang buhay na gusto nila.
+Maraming goal kung bakit tayo nandito. Trabaho. Bahay. Pera. Iniisip ng marami, iyon ang magbibigay ng happiness, security, at better future.
 
-Pero ito ang naranasan naming mag-asawa, ang realidad ng buhay sa Canada:
+Pero ang buhay, may mga stage. Narinig n'yo na siguro ito:
 
-Sleep. Eat. Work.
+Kapag **bata** tayo, may time, may lakas… pero walang money.
 
-Tapos… less sleep. More work. More eat! *(hayaan silang tumawa)*
+Kapag **adult** na tayo, may lakas, may money, kahit kaunti… pero walang time.
 
-Minsan, nagpa-picture kami sa snow. Pinost namin. May nag-comment: "Wow, ang yaman mo na!"
+Kapag **may-edad** na tayo, may time na ulit… pero hindi na gaya ng dati ang lakas.
+
+**Parang laging may kulang.**
 
 *(huminto)*
 
-Kung alam mo lang. *(ngumiti)*
+Kami ng asawa ko, nasa adult stage na kami. At ito ang na-experience namin dito sa Canada:
 
-Ito ba talaga ang buhay na gusto natin?
+Sleep. Eat. Work.
+
+Tapos… less sleep. More work. **More eat!** *(hayaan silang tumawa)*
+
+Ito na ba ang buhay na gusto natin?
 
 **[PAUSE]**
 
@@ -77,9 +87,9 @@ Ano ba talaga ang dapat nating habulin? Sabi ng Bibliya, may **==pinakamagandang
 
 Mayayaman na sila. Pero may kailangan pa rin silang abutin. Kaya hindi pala pera ang sagot.
 
-Ano ang tunay na buhay? Sa bersikulo 12, ang tawag dito ay **"buhay na walang hanggan."** Sabi ng referensya natin, mabubuhay tayo "gaya ng orihinal na nilayon ng Diyos para sa atin." Walang pagtanda. Walang kamatayan. At walang sakit!
+Ano po ang tunay na buhay? Sinasagot iyan sa bersikulo 12. Makikita natin doon: **"Manghawakan kang mahigpit sa buhay na walang hanggan."** Ito talaga ang gusto ng Diyos para sa atin mula pa sa simula. Walang pagtanda. Walang kamatayan. At walang sakit!
 
-At saan tayo titira? Sabi ng Awit 37:29: **"Ang mga matuwid ang magmamay-ari ng lupa, At titira sila roon magpakailanman."** Dito mismo sa lupa, kapag paraiso na ito.
+At saan tayo titira? Sabi ng Awit 37:29: **"Ang mga matuwid ang magmamay-ari ng lupa, At titira sila roon magpakailanman."** Dito mismo sa lupa, kapag paraiso na ito. **Doon, wala nang kulang.**
 
 Magkano naman kaya iyon? Fifteen thousand nga, hindi ko na kaya. Buhay na walang hanggan pa?
 
@@ -97,7 +107,7 @@ Bakit ito ang dapat nating abutin? Kasi **==wala nang mas kapaki-pakinabang na t
 
 ### Ngayon pa lang
 
-Maraming nangangako ng magandang buhay dahil may kikitain sila sa atin. Iba si Jehova. Buksan po natin ang Isaias kabanata 48, bersikulo 17. Pansinin kung sino ang makikinabang.
+Buksan po natin ang Isaias kabanata 48, bersikulo 17. Pansinin kung sino ang makikinabang.
 
 *[Basahin ang Isaias 48:17]*
 
@@ -106,7 +116,11 @@ Maraming nangangako ng magandang buhay dahil may kikitain sila sa atin. Iba si J
 
 **"Para makinabang ka."** Tayo pala ang iniisip niya. At totoo iyan. Kapag sinusunod natin ang Bibliya, mas masaya ang pamilya, at mas mahimbing ang tulog natin sa gabi.
 
-Kaya ba iyan ng pera? Tumaas nga ang sahod natin. Tumaas din ang renta! *(ngumiti)* At kung pera naman ang mamahalin natin, sabi ng Eclesiastes 5:10: **"Ang maibigin sa pilak ay hindi makokontento sa pilak."**
+Kaya ba iyan ng pera? Minsan, nagpa-picture kaming mag-asawa sa snow. Pinost namin. May nag-comment: "Wow, ang yaman mo na!"
+
+*(huminto)*
+
+Kung alam mo lang. *(ngumiti)* Tumaas nga ang sahod natin. Tumaas din ang renta! *(ngumiti)* At kung pera naman ang mamahalin natin, sabi ng Eclesiastes 5:10: **"Ang maibigin sa pilak ay hindi makokontento sa pilak."**
 
 ### At sa hinaharap
 
@@ -252,7 +266,11 @@ Kaya **==abutin na natin ngayon ang tunay na buhay==**. Hindi mamaya. Hindi buka
 
 Isipin po natin: nasa Paraiso na tayo. Sa wakas, greener pasture na talaga. Green na green! *(ngumiti)*
 
+May time na. May lakas na ulit. At ang money? *(huminto)* Hindi na natin kailangan! *(ngumiti)*
+
 Wala nang ospital. Wala nang bill. Wala nang nagpapaalam sa airport. Wala nang magulang na sa cellphone lang nakikita ang anak niya.
+
+**Wala nang kulang.**
 
 Paano tayo makakarating doon? **Pag-aaral. Pagbabago. Pag-aalay.** *(tatlong daliri)* At **bautismo**.
 

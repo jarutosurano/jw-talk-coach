@@ -4,6 +4,15 @@ All notable changes to this project will be documented in this file.
 
 ---
 
+## [4.81.0] - 2026-12-29
+
+### Changed
+
+- Public talk Blg. 90 v10: Section 1 now opens with the stages of life (each one lacks time, money or strength), answered
+  in the conclusion with "Wala nang kulang". New bridge from the opening story to the theme (life in the Philippines, life
+  in Canada, the real life). Why: Jayr's ideas from reading v9 aloud, checked by three reviewers. Still a draft: he
+  continues Dec 30; the after-video part is still a template.
+
 ## [4.80.0] - 2026-12-29
 
 ### Changed
